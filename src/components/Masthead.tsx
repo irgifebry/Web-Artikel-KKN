@@ -9,7 +9,7 @@ const nav = [
   { href: "/anggota", label: "Anggota" },
 ];
 
-const today = new Date("2025-09-05").toLocaleDateString("id-ID", {
+const today = new Date().toLocaleDateString("id-ID", {
   weekday: "long",
   year: "numeric",
   month: "long",
@@ -21,8 +21,7 @@ export function Masthead() {
     <header className="border-b-2 border-ink bg-paper sticky top-0 z-30">
       <div className="container">
         <div className="flex items-center justify-between border-b border-rule py-2 text-[11px] uppercase tracking-wider text-muted">
-          <time dateTime="2025-09-05">{today}</time>
-          <div className="hidden sm:block">Edisi Pelaporan KKN 2025</div>
+          <time dateTime={new Date().toISOString().slice(0, 10)}>{today}</time>
         </div>
         <div className="py-4 text-center">
           <Link

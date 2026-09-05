@@ -18,12 +18,29 @@ export function Footer() {
             </p>
           </div>
           <div>
-            <div className="kicker mb-3">Kontak</div>
-            <p className="text-sm">
-              {profilKelompok.kontak.email}
-              <br />
-              {profilKelompok.kontak.alamat}
-            </p>
+            <div className="kicker mb-3">Media Sosial</div>
+            <ul className="space-y-1 text-sm">
+              <li>
+                <a
+                  href="https://www.instagram.com/jejakdidesa/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-accent"
+                >
+                  Instagram (@jejakdidesa)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.tiktok.com/@kkn25desacinangneng"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-accent"
+                >
+                  TikTok (@kkn25desacinangneng)
+                </a>
+              </li>
+            </ul>
           </div>
           <div>
             <div className="kicker mb-3">Navigasi</div>
@@ -53,7 +70,7 @@ export function Footer() {
         </div>
         <div className="mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-t border-rule pt-4 text-[11px] uppercase tracking-wider text-muted">
           <div>
-            © {new Date().getFullYear()} KKN 25 UIKA — {profilKelompok.periode}
+            ©2026 JejakDiDesa — {profilKelompok.periode}
           </div>
           <div>Laporan Pengabdian Masyarakat</div>
         </div>

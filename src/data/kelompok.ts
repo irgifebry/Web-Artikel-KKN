@@ -4,7 +4,7 @@ export const profilKelompok = {
   kecamatan: "Ciampea",
   kabupaten: "Kabupaten Bogor",
   provinsi: "Jawa Barat",
-  periode: "21 Juli - 5 September 2025",
+  periode: "1 - 31 Agustus 2026",
   tema: "Pemberdayaan Masyarakat Berbasis Potensi Lokal",
   universitas: "Universitas Ibn Khaldun (UIKA) Bogor",
   programUnggulan: [
