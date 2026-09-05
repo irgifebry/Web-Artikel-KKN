@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { profilKelompok } from "@/data/kelompok";
 import { dosenPembimbing } from "@/data/anggota";
 
@@ -44,9 +45,16 @@ export default function ProfilPage() {
       <h2 className="mt-10 font-serif text-2xl font-black border-b-2 border-ink pb-2">
         Program Unggulan
       </h2>
-      <ol className="mt-4 space-y-2 list-decimal pl-5 text-[16px]">
+      <ol className="mt-4 space-y-3 list-decimal pl-5 text-[16px]">
         {profilKelompok.programUnggulan.map((p) => (
-          <li key={p}>{p}</li>
+          <li key={p.slug}>
+            <Link
+              href={`/artikel/${p.slug}`}
+              className="hover:text-accent font-semibold underline underline-offset-4 decoration-rule hover:decoration-accent transition-colors"
+            >
+              {p.nama}
+            </Link>
+          </li>
         ))}
       </ol>
     </div>

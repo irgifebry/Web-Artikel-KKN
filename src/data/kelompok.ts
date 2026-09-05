@@ -1,5 +1,5 @@
 export const profilKelompok = {
-  nama: "Kelompok 25 KKN UIKA 2025",
+  nama: "Kelompok 25 KKN UIKA 2026",
   desa: "Desa Cinangneng",
   kecamatan: "Tenjolaya",
   kabupaten: "Kabupaten Bogor",
@@ -8,8 +8,18 @@ export const profilKelompok = {
   tema: "Pemberdayaan Masyarakat Berbasis Potensi Lokal",
   universitas: "Universitas Ibn Khaldun (UIKA) Bogor",
   programUnggulan: [
-    "Program CERIA (Cerdas, Berilmu, dan Beradab) di SMPIT Yashoda",
-    "Inovasi Reflektor Jalan Berbahan Paralon di Desa Cinangneng",
+    {
+      nama: "Program CERIA (Cerdas, Berilmu, dan Beradab) di SMPIT Yashoda",
+      slug: "program-ceria-smpit-yashoda",
+    },
+    {
+      nama: "Inovasi Reflektor Jalan Berbahan Paralon di Desa Cinangneng",
+      slug: "reflektor-jalan-paralon-desa-cinangneng",
+    },
+    {
+      nama: "Digitalisasi Pemasaran UMKM melalui Shopee dan Media Promosi",
+      slug: "digitalisasi-pemasaran-umkm-shopee-cinangneng",
+    },
   ],
   kontak: {
     email: "kkn25.cinangneng@uika-bogor.ac.id",

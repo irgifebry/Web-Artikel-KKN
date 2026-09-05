@@ -32,9 +32,16 @@ export default function HomePage() {
           </div>
           <aside>
             <div className="kicker mb-2">Program Unggulan</div>
-            <ol className="space-y-1 list-decimal pl-5 text-[15px]">
+            <ol className="space-y-2 list-decimal pl-5 text-[15px]">
               {profilKelompok.programUnggulan.map((p) => (
-                <li key={p}>{p}</li>
+                <li key={p.slug}>
+                  <Link
+                    href={`/artikel/${p.slug}`}
+                    className="hover:text-accent font-medium underline underline-offset-2 decoration-rule hover:decoration-accent"
+                  >
+                    {p.nama}
+                  </Link>
+                </li>
               ))}
             </ol>
           </aside>
