@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import { Source_Serif_4, Source_Sans_3 } from "next/font/google";
+import { Lora, Source_Sans_3 } from "next/font/google";
 import "./globals.css";
 import { Masthead } from "@/components/Masthead";
 import { Footer } from "@/components/Footer";
 
-const serif = Source_Serif_4({
+const serif = Lora({
   subsets: ["latin"],
-  weight: ["400", "600", "700", "900"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
   display: "swap",
   variable: "--font-serif",
 });
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "KKN 25 Desa Cinangneng — Universitas Ibn Khaldun",
     description:
-      "Lima artikel ilmiah hasil pengabdian masyarakat KKN 25 UIKA di Desa Cinangneng.",
+      "Artikel ilmiah pilihan hasil pengabdian masyarakat KKN 25 UIKA di Desa Cinangneng.",
     type: "website",
     locale: "id_ID",
   },

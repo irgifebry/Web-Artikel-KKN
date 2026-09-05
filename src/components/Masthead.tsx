@@ -24,14 +24,14 @@ export function Masthead() {
           <time dateTime="2025-09-05">{today}</time>
           <div className="hidden sm:block">Edisi Pelaporan KKN 2025</div>
         </div>
-        <div className="py-6 text-center">
+        <div className="py-4 text-center">
           <Link
             href="/"
-            className="font-serif text-3xl sm:text-5xl font-black tracking-tight text-ink hover:text-ink"
+            className="font-serif text-2xl sm:text-3xl font-black tracking-tight text-ink hover:text-ink"
           >
             KKN 25 Cinangneng
           </Link>
-          <div className="mt-1 text-[11px] uppercase tracking-[0.25em] text-muted">
+          <div className="mt-1 text-[11px] uppercase tracking-[0.22em] text-muted">
             Universitas Ibn Khaldun Bogor
           </div>
         </div>
