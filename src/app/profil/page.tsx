@@ -59,10 +59,13 @@ export default function ProfilPage() {
         {anggota.map((m, idx) => (
           <li
             key={m.nama}
-            className="flex items-baseline gap-2 border-b border-rule py-1.5 text-[15px]"
+            className="flex items-baseline justify-between border-b border-rule py-1.5 text-[15px]"
           >
-            <span className="text-[12px] text-muted w-6">{idx + 1}.</span>
-            <span className="font-semibold">{m.nama}</span>
+            <div>
+              <span className="text-[12px] text-muted w-6 inline-block">{idx + 1}.</span>
+              <span className="font-semibold">{m.nama}</span>
+            </div>
+            {m.nim ? <span className="text-[12px] text-muted font-mono">{m.nim}</span> : null}
           </li>
         ))}
       </ul>

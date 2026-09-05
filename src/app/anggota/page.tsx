@@ -28,9 +28,9 @@ export default function AnggotaPage() {
             </div>
             <div>
               <h2 className="font-serif text-base font-bold leading-snug">{m.nama}</h2>
-              {m.peran || m.prodi ? (
-                <p className="text-[12px] text-muted mt-0.5">
-                  {[m.peran, m.prodi].filter(Boolean).join(" · ")}
+              {m.nim ? (
+                <p className="text-[12px] text-muted mt-0.5 font-mono">
+                  NPM: {m.nim}
                 </p>
               ) : null}
             </div>
