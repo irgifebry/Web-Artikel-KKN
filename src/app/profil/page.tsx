@@ -1,5 +1,5 @@
 import { profilKelompok } from "@/data/kelompok";
-import { anggota, dosenPembimbing } from "@/data/anggota";
+import { anggota, dosenPembimbing, deptMap } from "@/data/anggota";
 
 export const metadata = {
   title: "Profil Kelompok",
@@ -55,20 +55,37 @@ export default function ProfilPage() {
       <h2 className="mt-10 font-serif text-2xl font-black border-b-2 border-ink pb-2">
         Daftar Anggota ({anggota.length})
       </h2>
-      <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
-        {anggota.map((m, idx) => (
-          <li
-            key={m.nama}
-            className="flex items-baseline justify-between border-b border-rule py-1.5 text-[15px]"
-          >
-            <div>
-              <span className="text-[12px] text-muted w-6 inline-block">{idx + 1}.</span>
-              <span className="font-semibold">{m.nama}</span>
-            </div>
-            {m.nim ? <span className="text-[12px] text-muted font-mono">{m.nim}</span> : null}
-          </li>
-        ))}
-      </ul>
+      <div className="mt-4 overflow-x-auto">
+        <table className="w-full text-left text-sm border-collapse">
+          <thead>
+            <tr className="border-b-2 border-ink text-[12px] uppercase tracking-wider text-muted">
+              <th className="py-2 pr-2 w-8">No</th>
+              <th className="py-2 px-2">Nama</th>
+              <th className="py-2 px-2">NPM</th>
+              <th className="py-2 pl-2">Fakultas &amp; Program Studi</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-rule">
+            {anggota.map((m, idx) => (
+              <tr key={m.nama} className="hover:bg-paper/50">
+                <td className="py-2 pr-2 text-muted text-[12px]">{idx + 1}.</td>
+                <td className="py-2 px-2 font-semibold">{m.nama}</td>
+                <td className="py-2 px-2 font-mono text-[12px] text-muted">{m.nim || "-"}</td>
+                <td className="py-2 pl-2 text-[13px]">
+                  {m.prodi ? (
+                    <span>
+                      <strong className="font-semibold text-ink">{m.prodi}</strong>
+                      <span className="text-muted text-[12px] block">{deptMap[m.prodi] || ""}</span>
+                    </span>
+                  ) : (
+                    "-"
+                  )}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
 
       <h2 className="mt-10 font-serif text-2xl font-black border-b-2 border-ink pb-2">
         Kontak
