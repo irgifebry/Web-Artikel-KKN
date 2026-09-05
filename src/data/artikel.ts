@@ -190,7 +190,7 @@ Kegiatan pendampingan UMKM tersebut sekaligus menunjukkan bahwa mahasiswa memili
 KKN Kelompok 25 UIKA Bogor berharap langkah sederhana melalui digitalisasi pemasaran ini dapat menjadi awal dari perkembangan UMKM yang lebih besar di Desa Cinangneng, khususnya Kampung Cikalangcing, serta memberikan manfaat yang dapat dirasakan masyarakat secara berkelanjutan.`,
     penulis: ["Muhammad Faiz Hilman", "Tim KKN Kelompok 25"],
     tanggal: "2026-08-28",
-    cover: "/img/artikel/ceria.jpg",
+    cover: "/img/artikel/umkm-shopee.jpg",
     featured: false,
     tag: ["umkm", "digitalisasi", "shopee", "ekonomi"],
     lokasi: "Kampung Cikalangcing RT 19, Desa Cinangneng",
