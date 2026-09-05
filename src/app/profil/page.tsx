@@ -36,9 +36,7 @@ export default function ProfilPage() {
           <dd className="mt-1">
             {dosenPembimbing.nama}
             <br />
-            <span className="text-muted text-[13px]">
-              {dosenPembimbing.prodi} &middot; NIDN {dosenPembimbing.nip}
-            </span>
+            <span className="text-muted text-[13px]">NIDN {dosenPembimbing.nip}</span>
           </dd>
         </div>
       </dl>
