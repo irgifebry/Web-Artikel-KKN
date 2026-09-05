@@ -4,7 +4,7 @@ export function Footer() {
   return (
     <footer className="mt-16 border-t-2 border-ink bg-paper">
       <div className="container py-10">
-        <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-8">
+        <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-8 text-center sm:text-left">
           <div>
             <div className="font-serif text-2xl font-black">
               KKN 25 Cinangneng
@@ -42,7 +42,7 @@ export function Footer() {
             </ul>
           </div>
         </div>
-        <div className="mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-t border-rule pt-4 text-[11px] uppercase tracking-wider text-muted">
+        <div className="mt-8 flex flex-col sm:flex-row items-center sm:items-center justify-between gap-2 border-t border-rule pt-4 text-[11px] uppercase tracking-wider text-muted text-center sm:text-left">
           <div>
             ©2026 JejakDiDesa — {profilKelompok.periode}
           </div>
