@@ -23,6 +23,16 @@ export default function AnggotaPage() {
         <h1 className="mt-1 font-serif text-4xl font-black">Anggota Kelompok ({anggota.length})</h1>
       </header>
 
+      <section className="mb-10 border-b-2 border-ink pb-6">
+        <div className="kicker">Dosen Pembimbing Lapangan</div>
+        <p className="mt-2 font-serif text-2xl font-bold">
+          {dosenPembimbing.nama}
+        </p>
+        <p className="text-[13px] text-muted mt-0.5">
+          NIDN {dosenPembimbing.nip}
+        </p>
+      </section>
+
       <div className="space-y-12">
         {DIVISI_LIST.map((div) => {
           const anggotaDivisi = anggota.filter((m) => m.divisi === div.id);
@@ -69,16 +79,6 @@ export default function AnggotaPage() {
           );
         })}
       </div>
-
-      <section className="mt-12 border-t-2 border-ink pt-6">
-        <div className="kicker">Dosen Pembimbing Lapangan</div>
-        <p className="mt-2 font-serif text-2xl font-bold">
-          {dosenPembimbing.nama}
-        </p>
-        <p className="text-[13px] text-muted">
-          NIDN {dosenPembimbing.nip}
-        </p>
-      </section>
     </div>
   );
 }
