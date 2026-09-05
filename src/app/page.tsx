@@ -1,34 +1,12 @@
 import Link from "next/link";
 import { FeaturedHero } from "@/components/FeaturedHero";
-import { ArticleCard } from "@/components/ArticleCard";
-import { artikel, artikelFeatured } from "@/data/artikel";
+import { artikelFeatured } from "@/data/artikel";
 import { profilKelompok } from "@/data/kelompok";
-
-const lainnya = artikel.filter((a) => !a.featured);
 
 export default function HomePage() {
   return (
     <div className="container py-8 sm:py-12">
       <FeaturedHero items={artikelFeatured} />
-
-      <section aria-labelledby="lainnya" className="mt-12">
-        <header className="flex items-end justify-between border-b-2 border-ink pb-2 mb-6">
-          <h2 id="lainnya" className="font-serif text-2xl font-black">
-            Artikel Lainnya
-          </h2>
-          <Link
-            href="/artikel/"
-            className="text-[12px] uppercase tracking-wider font-semibold hover:text-accent"
-          >
-            Semua artikel &rarr;
-          </Link>
-        </header>
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {lainnya.map((a) => (
-            <ArticleCard key={a.slug} a={a} />
-          ))}
-        </div>
-      </section>
 
       <section
         aria-labelledby="tentang-kelompok"

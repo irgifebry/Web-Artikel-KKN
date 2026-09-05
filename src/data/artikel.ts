@@ -45,66 +45,6 @@ Replikasi sistem di tiga desa tetangga sedang dalam tahap diskusi awal.`,
     tag: ["pemerintahan", "digitalisasi", "pelayanan"],
     lokasi: "Kantor Desa Cinangneng",
   },
-  {
-    slug: "literasi-keuangan-umkm-kelurahan",
-    judul:
-      "Literasi Keuangan untuk Pelaku UMKM: Menahan Inflasi dari Akar Rumput",
-    kicker: "EKONOMI",
-    dek: "Sebanyak 24 pelaku UMKM mengikuti pelatihan pembukuan sederhana dan strategi harga di tengah kenaikan bahan pokok.",
-    isi: `Sebanyak 24 pelaku UMKM Desa Cinangneng mengikuti pelatihan literasi keuangan selama dua hari. Materi mencakup pencatatan arus kas, penentuan harga pokok, dan strategi menghadapi fluktuasi harga bahan.
-
-Pelatihan dilaksanakan di Aula Kelurahan dengan pendampingan langsung dari mahasiswa KKN yang sebelumnya telah mengikuti ToT dari dosen Akuntansi UIKA. Setelah pelatihan, delapan pelaku UMKM mengadopsi pembukuan digital berbasis aplikasi gratis.
-
-Ibu Euis, pemilik warung kelontong, mengaku kini bisa membedakan laba dan omzet. "Dulu semua dicampur. Sekarang ada catatan harian, terasa lebih tenang," katanya.
-
-Tantangan terbesar adalah keberlanjutan. Tim mengusulkan pembentukan komunitas pembukuan UMKM desa yang difasilitasi Karang Taruna.`,
-    penulis: ["Rina Agustina", "Fajar Nugraha"],
-    tanggal: "2025-08-26",
-    cover: "/img/artikel/umkm.svg",
-    featured: false,
-    tag: ["ekonomi", "umkm", "literasi"],
-    lokasi: "Aula Kelurahan Cinangneng",
-  },
-  {
-    slug: "kebun-sekolah-edukasi-pangan",
-    judul:
-      "Kebun Sekolah Sebagai Media Edukasi Pangan Lokal di SDN Cinangneng 02",
-    kicker: "PENDIDIKAN",
-    dek: "Program kebun sekolah memperkenalkan tanaman pangan lokal kepada 120 siswa kelas 4 hingga 6.",
-    isi: `SDN Cinangneng 02 memiliki lahan kosong di sisi timur yang selama ini tidak termanfaatkan. Kelompok 25 KKN UIKA menginisiasi kebun sekolah dengan pendampingan guru.
-
-Sebanyak 120 siswa kelas 4 hingga 6 dilibatkan dalam proses tanam, rawat, dan panen. Tanaman pilihan: kangkung, bayam, tomat ceri, dan cabai rawit. Panen pertama dilakukan enam minggu setelah tanam.
-
-Kepala Sekolah, Bapak Endang, menyebut kebun menjadi media belajar lintas mata pelajaran. "IPA, Bahasa Indonesia, sampai Matematika, semua bisa pakai kebun ini," ujarnya.
-
-Hasil panen dibagikan ke siswa dan sebagian dijual untuk membeli bibit periode berikutnya. Program ini rencananya menjadi ekstrakurikuler wajib pada tahun ajaran baru.`,
-    penulis: ["Maya Sari", "Bayu Setiawan"],
-    tanggal: "2025-09-02",
-    cover: "/img/artikel/kebun.svg",
-    featured: false,
-    tag: ["pendidikan", "pangan", "lingkungan"],
-    lokasi: "SDN Cinangneng 02",
-  },
-  {
-    slug: "bank-sampah-unit-produksi",
-    judul:
-      "Bank Sampah Unit: Mengubah Timbunan Plastik Menjadi Tabungan Warga",
-    kicker: "LINGKUNGAN",
-    dek: "Unit bank sampah di RW 05 berhasil menarik 68 nasabah dan mengelola 340 kilogram sampah plastik dalam dua bulan.",
-    isi: `Sampah plastik menjadi masalah lingkungan yang nyata di RW 05. Kelompok 25 KKN UIKA mendampingi warga mendirikan unit bank sampah dengan sistem tabungan.
-
-Dalam dua bulan operasional, tercatat 68 nasabah aktif dan 340 kilogram sampah plastik berhasil dipilah serta dijual ke pengepul. Hasil penjualan dikelola sebagai tabungan kolektif untuk kas RW.
-
-Ketua RW 05, Bapak Asep, menyampaikan rencana perluasan. "Tahun depan kami tambah dropbox di tiga titik. Sampah harus jadi berkah, bukan musibah," ujarnya.
-
-Program ini juga menjadi percontohan bagi RW 02 dan RW 04 yang sedang dalam tahap persiapan. Dokumentasi prosedur operasional disusun untuk replikasi.`,
-    penulis: ["Tegar Wicaksono", "Putri Ananda"],
-    tanggal: "2025-09-04",
-    cover: "/img/artikel/sampah.svg",
-    featured: false,
-    tag: ["lingkungan", "sampah", "warga"],
-    lokasi: "RW 05, Desa Cinangneng",
-  },
 ];
 
 export const artikelFeatured = artikel.filter((a) => a.featured);
