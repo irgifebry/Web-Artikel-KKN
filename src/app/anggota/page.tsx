@@ -49,7 +49,7 @@ export default function AnggotaPage() {
                 {anggotaDivisi.map((m) => (
                   <article
                     key={m.nim}
-                    className="border border-rule p-4 flex items-center gap-4 bg-paper"
+                    className="border border-rule p-4 flex items-center gap-4 bg-paper hover-lift"
                   >
                     <div
                       aria-hidden="true"

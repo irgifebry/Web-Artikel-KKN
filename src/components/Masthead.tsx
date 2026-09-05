@@ -66,7 +66,7 @@ export function Masthead() {
 
           {/* Mobile menu dropdown */}
           {isOpen && (
-            <ul className="sm:hidden mt-2 pt-2 border-t border-rule space-y-2 text-[13px] uppercase tracking-wider font-semibold text-center">
+            <ul className="sm:hidden mt-2 pt-2 border-t border-rule space-y-2 text-[13px] uppercase tracking-wider font-semibold text-center animate-slideDown">
               {nav.map((n) => (
                 <li key={n.href}>
                   <Link
