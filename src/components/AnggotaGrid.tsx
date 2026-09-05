@@ -51,7 +51,7 @@ export function AnggotaGrid({ anggota }: { anggota: Anggota[] }) {
                       <button
                         type="button"
                         onClick={() => setSelectedAnggota(m)}
-                        className="relative shrink-0 w-14 h-14 rounded-full overflow-hidden border border-rule bg-rule focus:outline-none focus:ring-2 focus:ring-accent cursor-pointer group"
+                        className="relative shrink-0 w-14 h-14 rounded-full overflow-hidden border border-rule bg-rule focus:outline-none focus:ring-2 focus:ring-accent cursor-pointer group transition-transform duration-200 active:scale-90 hover:scale-105"
                         title="Klik untuk memperbesar foto & lihat detail"
                       >
                         <Image
@@ -100,7 +100,7 @@ export function AnggotaGrid({ anggota }: { anggota: Anggota[] }) {
           onClick={() => setSelectedAnggota(null)}
         >
           <div
-            className="relative bg-paper border-2 border-ink p-6 max-w-sm w-full rounded-lg shadow-2xl animate-slideDown"
+            className="relative bg-paper border-2 border-ink p-6 max-w-sm w-full rounded-lg shadow-2xl animate-popIn"
             onClick={(e) => e.stopPropagation()}
           >
             <button

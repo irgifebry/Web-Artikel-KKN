@@ -25,10 +25,15 @@ const config: Config = {
           "0%": { opacity: "0", transform: "translateY(-10px)" },
           "100%": { opacity: "1", transform: "translateY(0)" },
         },
+        popIn: {
+          "0%": { opacity: "0", transform: "scale(0.85) translateY(12px)" },
+          "100%": { opacity: "1", transform: "scale(1) translateY(0)" },
+        },
       },
       animation: {
-        fadeIn: "fadeIn 0.5s ease-out forwards",
+        fadeIn: "fadeIn 0.4s ease-out forwards",
         slideDown: "slideDown 0.3s ease-out forwards",
+        popIn: "popIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards",
       },
     },
   },
