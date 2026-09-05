@@ -72,7 +72,6 @@ export function Footer() {
           <div>
             ©2026 JejakDiDesa — {profilKelompok.periode}
           </div>
-          <div>Laporan Pengabdian Masyarakat</div>
         </div>
       </div>
     </footer>
