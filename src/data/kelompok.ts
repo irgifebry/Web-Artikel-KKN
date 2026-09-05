@@ -16,10 +16,6 @@ export const profilKelompok = {
       nama: "Inovasi Reflektor Jalan Berbahan Paralon di Desa Cinangneng",
       slug: "reflektor-jalan-paralon-desa-cinangneng",
     },
-    {
-      nama: "Digitalisasi Pemasaran UMKM melalui Shopee dan Media Promosi",
-      slug: "digitalisasi-pemasaran-umkm-shopee-cinangneng",
-    },
   ],
   kontak: {
     email: "kkn25.cinangneng@uika-bogor.ac.id",
