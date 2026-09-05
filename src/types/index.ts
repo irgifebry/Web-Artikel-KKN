@@ -22,9 +22,9 @@ export type Komentar = {
 
 export type Anggota = {
   nama: string;
-  nim: string;
-  prodi: string;
-  peran: string;
+  nim?: string;
+  prodi?: string;
+  peran?: string;
 };
 
 export type GaleriFoto = {

@@ -3,7 +3,7 @@ import { anggota, dosenPembimbing } from "@/data/anggota";
 
 export const metadata = {
   title: "Profil Kelompok",
-  description: "Profil Kelompok 25 KKN UIKA 2025 di Desa Cinangneng.",
+  description: "Profil Kelompok 25 KKN UIKA 2026 di Desa Cinangneng.",
 };
 
 export default function ProfilPage() {
@@ -53,18 +53,16 @@ export default function ProfilPage() {
       </ol>
 
       <h2 className="mt-10 font-serif text-2xl font-black border-b-2 border-ink pb-2">
-        Anggota
+        Daftar Anggota ({anggota.length})
       </h2>
-      <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-        {anggota.map((m) => (
+      <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
+        {anggota.map((m, idx) => (
           <li
-            key={m.nim}
-            className="flex items-baseline justify-between border-b border-rule py-2"
+            key={m.nama}
+            className="flex items-baseline gap-2 border-b border-rule py-1.5 text-[15px]"
           >
+            <span className="text-[12px] text-muted w-6">{idx + 1}.</span>
             <span className="font-semibold">{m.nama}</span>
-            <span className="text-[12px] text-muted">
-              {m.peran} &middot; {m.prodi}
-            </span>
           </li>
         ))}
       </ul>
