@@ -8,8 +8,8 @@ export const profilKelompok = {
   tema: "Pemberdayaan Masyarakat Berbasis Potensi Lokal",
   universitas: "Universitas Ibn Khaldun (UIKA) Bogor",
   programUnggulan: [
-    "Edukasi Pencegahan Stunting",
-    "Digitalisasi Administrasi Desa",
+    "Program CERIA (Cerdas, Berilmu, dan Beradab) di SMPIT Yashoda",
+    "Inovasi Reflektor Jalan Berbahan Paralon di Desa Cinangneng",
   ],
   kontak: {
     email: "kkn25.cinangneng@uika-bogor.ac.id",
