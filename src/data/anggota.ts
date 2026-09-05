@@ -27,6 +27,8 @@ export const anggota: Anggota[] = [
   { nim: "231104011288", nama: "Indah Laudina", fakultas: "Fakultas Ekonomi dan Bisnis", kodeProdi: "MA", prodi: "Manajemen", divisi: "Acara" },
   { nim: "231105020005", nama: "Muhammad Yusuf Adbullah", fakultas: "Fakultas Agama Islam", kodeProdi: "HKI", prodi: "Hukum Keluarga Islam", divisi: "Acara" },
   { nim: "231106011051", nama: "Muhammad Haikal Haqoiq", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Acara" },
+  { nim: "231106011064", nama: "Aldi Rahman", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Acara" },
+  { nim: "231106030851", nama: "Andara Goestyawan", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TE", prodi: "Teknik Elektro", divisi: "Acara" },
 
   // Logistik
   { nim: "231105081142", nama: "Muhammad Musa Arsyad", fakultas: "Fakultas Agama Islam", kodeProdi: "IAT", prodi: "Ilmu Al-Qur'an dan Tafsir", divisi: "Logistik", peran: "Koordinator" },
@@ -34,8 +36,6 @@ export const anggota: Anggota[] = [
   { nim: "231104011303", nama: "Epa Dewanti", fakultas: "Fakultas Ekonomi dan Bisnis", kodeProdi: "MA", prodi: "Manajemen", divisi: "Logistik" },
   { nim: "231102031378", nama: "Tiara Bilqis", fakultas: "Fakultas Keguruan dan Ilmu Pendidikan", kodeProdi: "TP", prodi: "Teknologi Pendidikan", divisi: "Logistik" },
   { nim: "231107010712", nama: "Apison Murib", fakultas: "Fakultas Ilmu Kesehatan", kodeProdi: "KM", prodi: "Kesehatan Masyarakat", divisi: "Logistik" },
-  { nim: "231106011064", nama: "Aldi Rahman", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Logistik" },
-  { nim: "231106030851", nama: "Andara Goestyawan", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TE", prodi: "Teknik Elektro", divisi: "Logistik" },
 ];
 
 export const dosenPembimbing = {
