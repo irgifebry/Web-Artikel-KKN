@@ -6,7 +6,7 @@ const nav = [
   { href: "/artikel", label: "Artikel" },
   { href: "/profil", label: "Profil" },
   { href: "/galeri", label: "Galeri" },
-  { href: "/anggota", label: "Anggota" },
+  { href: "/anggota", label: "DPL & Anggota" },
 ];
 
 const today = new Date().toLocaleDateString("id-ID", {

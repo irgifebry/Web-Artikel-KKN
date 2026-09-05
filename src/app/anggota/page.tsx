@@ -3,8 +3,8 @@ import { initials } from "@/lib/format";
 import type { Anggota } from "@/types";
 
 export const metadata = {
-  title: "Anggota",
-  description: "Daftar anggota Kelompok 25 KKN UIKA 2026 berdasarkan divisi.",
+  title: "DPL & Anggota",
+  description: "Daftar DPL dan anggota Kelompok 25 KKN UIKA 2026 berdasarkan divisi.",
 };
 
 const DIVISI_LIST: { id: NonNullable<Anggota["divisi"]>; nama: string; deskripsi: string }[] = [
@@ -20,7 +20,7 @@ export default function AnggotaPage() {
     <div className="container py-10">
       <header className="border-b-2 border-ink pb-4 mb-8">
         <div className="kicker">Struktur Organisasi</div>
-        <h1 className="mt-1 font-serif text-4xl font-black">Anggota Kelompok ({anggota.length})</h1>
+        <h1 className="mt-1 font-serif text-4xl font-black">DPL & Anggota Kelompok ({anggota.length})</h1>
       </header>
 
       <section className="mb-10 border-b-2 border-ink pb-6">

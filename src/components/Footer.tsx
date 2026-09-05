@@ -62,7 +62,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/anggota" className="hover:text-accent">
-                  Anggota
+                  DPL & Anggota
                 </Link>
               </li>
             </ul>
