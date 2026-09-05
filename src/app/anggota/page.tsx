@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { anggota, dosenPembimbing } from "@/data/anggota";
 import { initials } from "@/lib/format";
 import type { Anggota } from "@/types";
@@ -51,12 +52,24 @@ export default function AnggotaPage() {
                     key={m.nim}
                     className="border border-rule p-4 flex items-center gap-4 bg-paper hover-lift"
                   >
-                    <div
-                      aria-hidden="true"
-                      className="shrink-0 grid place-items-center w-12 h-12 rounded-full bg-ink text-paper font-serif text-lg font-bold"
-                    >
-                      {initials(m.nama)}
-                    </div>
+                    {m.foto ? (
+                      <div className="relative shrink-0 w-14 h-14 rounded-full overflow-hidden border border-rule bg-rule">
+                        <Image
+                          src={m.foto}
+                          alt={m.nama}
+                          fill
+                          sizes="56px"
+                          className="object-cover"
+                        />
+                      </div>
+                    ) : (
+                      <div
+                        aria-hidden="true"
+                        className="shrink-0 grid place-items-center w-14 h-14 rounded-full bg-ink text-paper font-serif text-lg font-bold"
+                      >
+                        {initials(m.nama)}
+                      </div>
+                    )}
                     <div className="min-w-0 flex-1">
                       <h3 className="font-serif text-base font-bold leading-snug truncate">{m.nama}</h3>
                       {m.peran && (

@@ -27,6 +27,7 @@ export type Anggota = {
   kodeProdi: string;
   prodi: string;
   peran?: string;
+  foto?: string;
   divisi?: "BPH" | "PDD" | "Humas" | "Acara" | "Logistik";
 };
 
