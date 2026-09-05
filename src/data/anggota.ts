@@ -26,6 +26,7 @@ export const anggota: Anggota[] = [
   { nim: "231105041110", nama: "Alivia Zahra", fakultas: "Fakultas Agama Islam", kodeProdi: "ES", prodi: "Ekonomi Syariah", divisi: "Acara" },
   { nim: "231104011288", nama: "Indah Laudina", fakultas: "Fakultas Ekonomi dan Bisnis", kodeProdi: "MA", prodi: "Manajemen", divisi: "Acara" },
   { nim: "231105020005", nama: "Muhammad Yusuf Adbullah", fakultas: "Fakultas Agama Islam", kodeProdi: "HKI", prodi: "Hukum Keluarga Islam", divisi: "Acara" },
+  { nim: "231106011051", nama: "Muhammad Haikal Haqoiq", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Acara" },
 
   // Logistik
   { nim: "231105081142", nama: "Muhammad Musa Arsyad", fakultas: "Fakultas Agama Islam", kodeProdi: "IAT", prodi: "Ilmu Al-Qur'an dan Tafsir", divisi: "Logistik", peran: "Koordinator" },
@@ -35,7 +36,6 @@ export const anggota: Anggota[] = [
   { nim: "231107010712", nama: "Apison Murib", fakultas: "Fakultas Ilmu Kesehatan", kodeProdi: "KM", prodi: "Kesehatan Masyarakat", divisi: "Logistik" },
   { nim: "231106011064", nama: "Aldi Rahman", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Logistik" },
   { nim: "231106030851", nama: "Andara Goestyawan", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TE", prodi: "Teknik Elektro", divisi: "Logistik" },
-  { nim: "231106011051", nama: "Muhammad Haikal Haqoiq", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Logistik" },
 ];
 
 export const dosenPembimbing = {
