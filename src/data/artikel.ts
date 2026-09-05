@@ -153,6 +153,48 @@ Pada akhirnya, pengabdian mahasiswa tidak selalu harus diwujudkan melalui teknol
     tag: ["inovasi", "keselamatan-jalan", "reflektor-paralon"],
     lokasi: "RW 01, Desa Cinangneng",
   },
+  {
+    slug: "digitalisasi-pemasaran-umkm-shopee-cinangneng",
+    judul:
+      "Peran Mahasiswa KKN Kelompok 25 UIKA Bogor dalam Digitalisasi Pemasaran UMKM melalui Shopee dan Media Promosi di Desa Cinangneng",
+    kicker: "UMKM & EKONOMI",
+    dek: "Pendampingan digitalisasi pemasaran UMKM makanan ringan milik RT Doyok di Kampung Cikalangcing melalui pembukaan toko Shopee, foto produk, dan banner promosi usaha.",
+    isi: `BOGOR — Mahasiswa Kuliah Kerja Nyata (KKN) Universitas Ibn Khaldun (UIKA) Bogor Kelompok 25 melaksanakan kegiatan pemberdayaan dan pendampingan Usaha Mikro, Kecil, dan Menengah (UMKM) di Desa Cinangneng, khususnya di Kampung Cikalangcing RT 19, dengan membantu pelaku usaha Syaripudin atau yang akrab dikenal sebagai RT Doyok dalam mengembangkan pemasaran produk makanan ringan.
+
+Kegiatan ini menjadi salah satu bentuk nyata kontribusi mahasiswa KKN dalam mendorong pelaku UMKM untuk beradaptasi dengan perkembangan teknologi digital. Salah satu fokus utama kegiatan tersebut adalah digitalisasi pemasaran melalui marketplace Shopee serta penguatan media promosi secara langsung melalui pembuatan banner usaha.
+
+Dalam pelaksanaannya, mahasiswa KKN Kelompok 25 tidak hanya membuatkan akun Shopee untuk produk UMKM, tetapi juga memberikan pendampingan mengenai cara penggunaan dan pengelolaan akun tersebut. Pendampingan meliputi proses pengenalan fitur marketplace, pengunggahan produk, penulisan informasi produk, hingga pemanfaatan Shopee sebagai salah satu sarana untuk menjangkau konsumen yang lebih luas.
+
+Selain digitalisasi melalui marketplace, mahasiswa juga membantu melakukan dokumentasi dan foto produk agar produk makanan ringan yang dipasarkan memiliki tampilan yang lebih menarik dan informatif ketika ditampilkan secara daring.
+
+Tidak berhenti pada pemasaran digital, mahasiswa KKN Kelompok 25 juga membuat banner promosi usaha yang dipasang di lokasi usaha. Banner tersebut dirancang untuk memberikan identitas visual terhadap produk sekaligus memudahkan masyarakat sekitar maupun calon konsumen untuk mengetahui keberadaan dan jenis produk yang ditawarkan.
+
+Kegiatan tersebut diharapkan dapat membantu UMKM setempat agar tidak hanya mengandalkan pemasaran dari mulut ke mulut, tetapi mulai memanfaatkan teknologi sebagai sarana memperluas jangkauan pasar.
+
+Ujar Ketua KKN Kelompok 25, Faiz Hilman
+
+Ketua KKN Kelompok 25, Faiz Hilman, menyampaikan bahwa kegiatan pendampingan UMKM merupakan salah satu bentuk pengabdian mahasiswa kepada masyarakat yang diharapkan dapat memberikan manfaat berkelanjutan.
+
+"Kami ingin kegiatan KKN ini tidak hanya berhenti pada kegiatan seremonial, tetapi benar-benar memberikan sesuatu yang bisa digunakan dan dilanjutkan oleh masyarakat. Melalui pembuatan akun Shopee, pendampingan penggunaannya, foto produk, serta pembuatan banner, kami berharap UMKM di Kampung Cikalangcing dapat memiliki akses pemasaran yang lebih luas dan mampu mengikuti perkembangan zaman."
+
+Faiz juga menambahkan bahwa digitalisasi bukan berarti menghilangkan cara pemasaran konvensional, melainkan menjadi pelengkap untuk memperkuat pemasaran yang sudah berjalan.
+
+"Menurut kami, produk UMKM yang bagus harus dibarengi dengan cara pemasaran yang baik. Produk sudah ada, kualitas sudah ada, tinggal bagaimana produk tersebut bisa lebih dikenal oleh masyarakat. Karena itu, kami mencoba membantu dari sisi digital dan media promosi agar produk ini memiliki peluang untuk menjangkau konsumen yang lebih luas."
+
+Lebih lanjut, Faiz berharap pendampingan tersebut dapat memberikan motivasi kepada pelaku UMKM untuk terus mengembangkan usahanya secara mandiri.
+
+"Harapan kami, setelah KKN Kelompok 25 selesai, akun Shopee dan media promosi yang sudah dibuat tidak berhenti digunakan. Justru ini menjadi langkah awal agar usaha dapat terus berkembang, lebih dikenal, dan mampu meningkatkan penjualan. Kami percaya bahwa UMKM desa memiliki potensi besar apabila didukung dengan pemasaran yang tepat."
+
+Kegiatan pendampingan UMKM tersebut sekaligus menunjukkan bahwa mahasiswa memiliki peran strategis dalam mempertemukan potensi ekonomi masyarakat dengan perkembangan teknologi digital. Melalui kolaborasi antara mahasiswa dan pelaku UMKM, diharapkan tercipta ekosistem usaha yang lebih adaptif, kreatif, dan mampu berkembang di tengah persaingan pasar yang semakin luas.
+
+KKN Kelompok 25 UIKA Bogor berharap langkah sederhana melalui digitalisasi pemasaran ini dapat menjadi awal dari perkembangan UMKM yang lebih besar di Desa Cinangneng, khususnya Kampung Cikalangcing, serta memberikan manfaat yang dapat dirasakan masyarakat secara berkelanjutan.`,
+    penulis: ["Muhammad Faiz Hilman", "Tim KKN Kelompok 25"],
+    tanggal: "2026-08-28",
+    cover: "/img/artikel/ceria.jpg",
+    featured: false,
+    tag: ["umkm", "digitalisasi", "shopee", "ekonomi"],
+    lokasi: "Kampung Cikalangcing RT 19, Desa Cinangneng",
+  },
 ];
 
 export const artikelFeatured = artikel.filter((a) => a.featured);
