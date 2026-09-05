@@ -4,7 +4,7 @@ export function Footer() {
   return (
     <footer className="mt-16 border-t-2 border-ink bg-paper">
       <div className="container py-10">
-        <div className="grid gap-8 sm:grid-cols-2">
+        <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-8">
           <div>
             <div className="font-serif text-2xl font-black">
               KKN 25 Cinangneng
@@ -16,7 +16,7 @@ export function Footer() {
               {profilKelompok.kabupaten}
             </p>
           </div>
-          <div>
+          <div className="sm:text-right">
             <div className="kicker mb-3">Media Sosial</div>
             <ul className="space-y-1 text-sm">
               <li>
