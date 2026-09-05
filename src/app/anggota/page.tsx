@@ -28,6 +28,11 @@ export default function AnggotaPage() {
             </div>
             <div className="min-w-0 flex-1">
               <h2 className="font-serif text-base font-bold leading-snug truncate">{m.nama}</h2>
+              {m.peran && (
+                <span className="inline-block mt-0.5 px-1.5 py-0.5 text-[10px] uppercase tracking-wider font-bold bg-accent text-paper rounded-sm">
+                  {m.peran}
+                </span>
+              )}
               <p className="text-[11px] text-muted font-mono mt-0.5">
                 NPM: {m.nim}
               </p>

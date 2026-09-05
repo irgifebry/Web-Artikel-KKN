@@ -72,7 +72,14 @@ export default function ProfilPage() {
               <tr key={m.nim} className="hover:bg-paper/50">
                 <td className="py-2.5 pr-2 text-right text-muted text-[12px]">{idx + 1}.</td>
                 <td className="py-2.5 px-3 font-mono text-[12px] text-muted">{m.nim}</td>
-                <td className="py-2.5 px-3 font-semibold">{m.nama}</td>
+                <td className="py-2.5 px-3 font-semibold">
+                  {m.nama}
+                  {m.peran && (
+                    <span className="ml-2 inline-block px-1.5 py-0.5 text-[10px] uppercase tracking-wider font-bold bg-accent text-paper rounded-sm">
+                      {m.peran}
+                    </span>
+                  )}
+                </td>
                 <td className="py-2.5 px-3 text-[13px]">{m.fakultas}</td>
                 <td className="py-2.5 px-2 text-center font-semibold text-[12px]">{m.kodeProdi}</td>
                 <td className="py-2.5 pl-3 font-medium text-[13px]">{m.prodi}</td>
