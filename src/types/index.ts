@@ -22,8 +22,10 @@ export type Komentar = {
 
 export type Anggota = {
   nama: string;
-  nim?: string;
-  prodi?: string;
+  nim: string;
+  fakultas: string;
+  kodeProdi: string;
+  prodi: string;
   peran?: string;
 };
 

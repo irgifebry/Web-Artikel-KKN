@@ -1,5 +1,5 @@
 import { profilKelompok } from "@/data/kelompok";
-import { anggota, dosenPembimbing, deptMap } from "@/data/anggota";
+import { anggota, dosenPembimbing } from "@/data/anggota";
 
 export const metadata = {
   title: "Profil Kelompok",
@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function ProfilPage() {
   return (
-    <div className="container py-10 max-w-3xl">
+    <div className="container py-10 max-w-4xl">
       <div className="kicker">Profil</div>
       <h1 className="mt-1 font-serif text-4xl font-black">
         {profilKelompok.nama}
@@ -59,28 +59,23 @@ export default function ProfilPage() {
         <table className="w-full text-left text-sm border-collapse">
           <thead>
             <tr className="border-b-2 border-ink text-[12px] uppercase tracking-wider text-muted">
-              <th className="py-2 pr-2 w-8">No</th>
-              <th className="py-2 px-2">Nama</th>
-              <th className="py-2 px-2">NPM</th>
-              <th className="py-2 pl-2">Fakultas &amp; Program Studi</th>
+              <th className="py-2 pr-2 text-right w-10">No</th>
+              <th className="py-2 px-3">NPM</th>
+              <th className="py-2 px-3">Nama</th>
+              <th className="py-2 px-3">Fakultas</th>
+              <th className="py-2 px-2 text-center">Kode</th>
+              <th className="py-2 pl-3">Program Studi</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-rule">
             {anggota.map((m, idx) => (
-              <tr key={m.nama} className="hover:bg-paper/50">
-                <td className="py-2 pr-2 text-muted text-[12px]">{idx + 1}.</td>
-                <td className="py-2 px-2 font-semibold">{m.nama}</td>
-                <td className="py-2 px-2 font-mono text-[12px] text-muted">{m.nim || "-"}</td>
-                <td className="py-2 pl-2 text-[13px]">
-                  {m.prodi ? (
-                    <span>
-                      <strong className="font-semibold text-ink">{m.prodi}</strong>
-                      <span className="text-muted text-[12px] block">{deptMap[m.prodi] || ""}</span>
-                    </span>
-                  ) : (
-                    "-"
-                  )}
-                </td>
+              <tr key={m.nim} className="hover:bg-paper/50">
+                <td className="py-2.5 pr-2 text-right text-muted text-[12px]">{idx + 1}.</td>
+                <td className="py-2.5 px-3 font-mono text-[12px] text-muted">{m.nim}</td>
+                <td className="py-2.5 px-3 font-semibold">{m.nama}</td>
+                <td className="py-2.5 px-3 text-[13px]">{m.fakultas}</td>
+                <td className="py-2.5 px-2 text-center font-semibold text-[12px]">{m.kodeProdi}</td>
+                <td className="py-2.5 pl-3 font-medium text-[13px]">{m.prodi}</td>
               </tr>
             ))}
           </tbody>
