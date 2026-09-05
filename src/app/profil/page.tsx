@@ -51,15 +51,6 @@ export default function ProfilPage() {
           <li key={p}>{p}</li>
         ))}
       </ol>
-
-      <h2 className="mt-10 font-serif text-2xl font-black border-b-2 border-ink pb-2">
-        Kontak
-      </h2>
-      <p className="mt-4 text-[15px]">
-        {profilKelompok.kontak.email}
-        <br />
-        {profilKelompok.kontak.alamat}
-      </p>
     </div>
   );
 }
