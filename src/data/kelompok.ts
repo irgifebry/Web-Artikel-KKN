@@ -1,7 +1,7 @@
 export const profilKelompok = {
   nama: "Kelompok 25 KKN UIKA 2025",
   desa: "Desa Cinangneng",
-  kecamatan: "Ciampea",
+  kecamatan: "Tenjolaya",
   kabupaten: "Kabupaten Bogor",
   provinsi: "Jawa Barat",
   periode: "1 - 31 Agustus 2026",
@@ -14,6 +14,6 @@ export const profilKelompok = {
   kontak: {
     email: "kkn25.cinangneng@uika-bogor.ac.id",
     telepon: "0251-XXX-XXXX",
-    alamat: "Kantor Desa Cinangneng, Kec. Ciampea, Kab. Bogor",
+    alamat: "Kantor Desa Cinangneng, Kec. Tenjolaya, Kab. Bogor",
   },
 };
