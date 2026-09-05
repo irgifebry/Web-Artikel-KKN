@@ -141,7 +141,7 @@ export function AnggotaGrid({ anggota }: { anggota: Anggota[] }) {
 
               <div className="mt-4 w-full border-t border-rule pt-3 text-left space-y-1.5 text-xs">
                 <div className="flex justify-between py-0.5 border-b border-rule/60">
-                  <span className="text-muted">NPM / NIM:</span>
+                  <span className="text-muted">NPM:</span>
                   <span className="font-mono font-bold text-ink">{selectedAnggota.nim}</span>
                 </div>
                 <div className="flex justify-between py-0.5 border-b border-rule/60">
