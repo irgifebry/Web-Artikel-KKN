@@ -37,7 +37,7 @@ export default function ProfilPage() {
             {dosenPembimbing.nama}
             <br />
             <span className="text-muted text-[13px]">
-              {dosenPembimbing.prodi} &middot; NIP {dosenPembimbing.nip}
+              {dosenPembimbing.prodi} &middot; NIDN {dosenPembimbing.nip}
             </span>
           </dd>
         </div>

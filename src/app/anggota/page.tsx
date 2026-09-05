@@ -46,7 +46,7 @@ export default function AnggotaPage() {
           {dosenPembimbing.nama}
         </p>
         <p className="text-[13px] text-muted">
-          {dosenPembimbing.prodi} &middot; NIP {dosenPembimbing.nip}
+          {dosenPembimbing.prodi} &middot; NIDN {dosenPembimbing.nip}
         </p>
       </section>
     </div>

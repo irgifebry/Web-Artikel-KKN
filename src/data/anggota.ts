@@ -30,7 +30,7 @@ export const anggota: Anggota[] = [
 ];
 
 export const dosenPembimbing = {
-  nama: "Dr. Hj. Aminah, M.Pd.",
-  nip: "197005122005012003",
-  prodi: "Pendidikan Guru SD",
+  nama: "Dr. Yeni Raini, M.Pd., CPTNA, CAIP.",
+  nip: "1407098901",
+  prodi: "Dosen Pembimbing Lapangan",
 };
