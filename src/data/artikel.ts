@@ -88,26 +88,70 @@ Melalui Program CERIA, KKN Universitas Ibn Khaldun Bogor Kelompok 25 berupaya me
     lokasi: "SMPIT Yashoda, Desa Cinangneng",
   },
   {
-    slug: "digitalisasi-administrasi-desa",
+    slug: "reflektor-jalan-paralon-desa-cinangneng",
     judul:
-      "Digitalisasi Administrasi Desa: Langkah Awal Menuju Pelayanan Tanpa Kertas",
-    kicker: "PEMERINTAHAN",
-    dek: "Sistem informasi desa sederhana mempercepat pelayanan surat-menyurat dari rata-rata 3 hari menjadi 30 menit.",
-    isi: `Pelayanan administrasi di Kantor Desa Cinangneng sebelumnya didominasi pencatatan manual di buku besar. Warga harus bolak-balik minimal dua kali untuk satu jenis surat.
+      "Berawal dari Keresahan Warga, Mahasiswa KKN UIKA Bogor Sulap Paralon Jadi Reflektor Jalan di Desa Cinangneng",
+    kicker: "INOVASI DESA",
+    dek: "Inovasi tiang reflektor jalan berbahan pipa paralon dan stiker reflektif menjadi solusi pasif keselamatan pengendara pada ruas jalan minim penerangan di RW 01 Desa Cinangneng.",
+    isi: `BOGOR — Berawal dari keresahan warga terhadap kondisi sejumlah ruas jalan yang minim penerangan dan adanya beberapa kejadian kecelakaan, mahasiswa Kuliah Kerja Nyata (KKN) Kelompok 25 Universitas Ibn Khaldun (UIKA) Bogor menghadirkan inovasi sederhana berupa reflektor jalan berbahan paralon di Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
 
-Bersama perangkat desa, tim KKN 25 membangun prototipe sistem informasi berbasis spreadsheet terkontrol dan formulir digital. Pelatihan diberikan kepada seluruh staf kelurahan selama tiga hari.
+Program yang dilaksanakan di RW 01 Desa Cinangneng tersebut menjadi salah satu bentuk pengabdian mahasiswa kepada masyarakat, khususnya dalam merespons persoalan keselamatan pengguna jalan pada malam hari.
 
-Indikator keberhasilan: waktu rata-rata penerbitan surat keterangan turun dari 72 jam menjadi 30 menit. Arsip digital mengurangi ruang penyimpanan fisik hingga 40 persen.
+Kondisi jalan yang minim penerangan menjadi perhatian mahasiswa selama menjalankan kegiatan KKN. Berdasarkan keterangan warga dan hasil pengamatan lapangan, beberapa kejadian kecelakaan lalu lintas terjadi di ruas jalan RW 01 dalam beberapa minggu sebelum program dilaksanakan.
 
-Kepala Desa Cinangneng menyampaikan apresiasi. "Ini pondasi awal. Tahun depan kami usulkan ke kecamatan untuk pengembangan lebih lanjut," ujarnya.
+Sejumlah titik juga memiliki karakteristik yang perlu mendapat perhatian, seperti tikungan tajam, jalan dengan kontur naik-turun, serta bagian jalan yang berbatasan dengan saluran air dan area tebing rendah. Dalam kondisi minim cahaya, situasi tersebut dapat membuat batas jalan dan potensi bahaya lebih sulit dikenali oleh pengendara.
 
-Replikasi sistem di tiga desa tetangga sedang dalam tahap diskusi awal.`,
-    penulis: ["Irgi Febryansyah", "Muhammad Faiz Hilman"],
-    tanggal: "2026-08-20",
+Melihat kondisi tersebut, mahasiswa KKN Kelompok 25 tidak ingin sekadar mengidentifikasi persoalan. Mereka mencoba menghadirkan solusi yang sederhana, terjangkau, dan dapat diterapkan sesuai kondisi lingkungan setempat.
+
+Dari situlah gagasan membuat reflektor jalan berbahan paralon muncul.
+
+Berawal dari Pengamatan Lapangan
+
+Muhammad Haikal Haqoiq, mahasiswa Teknik Sipil Universitas Ibn Khaldun Bogor sekaligus anggota KKN Kelompok 25 yang mengepalai program reflektor jalan, mengatakan bahwa ide tersebut lahir dari hasil pengamatan mahasiswa selama berada di tengah masyarakat.
+
+"Kami melihat bahwa beberapa titik jalan di RW 01 cukup minim penerangan, terutama pada malam hari. Ditambah adanya beberapa kejadian kecelakaan yang disampaikan oleh warga, kami merasa perlu menghadirkan solusi yang sederhana tetapi tetap memiliki manfaat bagi keselamatan pengguna jalan."
+
+Menurut Haikal, pemilihan paralon sebagai material utama mempertimbangkan penggunaan bahan yang sederhana dan mudah diperoleh. Paralon dengan panjang sekitar satu meter diperkuat dengan campuran semen, pasir, dan kerikil untuk membantu menjaga kestabilan tiang.
+
+Setelah proses pengerasan, bagian luar paralon dilapisi stiker reflektif. Material tersebut berfungsi memantulkan cahaya ketika terkena sorotan lampu kendaraan sehingga dapat menjadi penanda visual bagi pengendara pada malam hari.
+
+"Kami mencoba memanfaatkan material yang sederhana dan mudah didapat. Paralon kami isi dengan campuran semen, pasir, dan kerikil supaya lebih kokoh, kemudian bagian luarnya diberi stiker reflektif. Dengan begitu, ketika terkena sorot lampu kendaraan pada malam hari, reflektornya dapat membantu menunjukkan batas atau arah jalan."
+
+Proses pembuatan dilakukan secara mandiri oleh mahasiswa KKN Kelompok 25 di posko KKN. Para mahasiswa membagi tugas mulai dari pemotongan paralon, pengisian campuran semen, pasir dan kerikil, pemasangan stiker reflektif, hingga pemasangan reflektor di lokasi yang telah ditentukan.
+
+Sebelum dipasang, mahasiswa berkoordinasi dengan Ketua RW 01 dan perangkat Desa Cinangneng untuk menentukan titik-titik yang menjadi prioritas.
+
+Pemasangan dilakukan pada waktu ketika arus kendaraan relatif sepi agar tidak mengganggu aktivitas masyarakat. Setelah seluruh reflektor terpasang, mahasiswa melakukan pengamatan visual pada malam hari untuk melihat kemampuan reflektor dalam memantulkan cahaya sekaligus memastikan kestabilan struktur di lapangan.
+
+Cahaya Lampu Kendaraan Jadi Penanda di Jalan Gelap
+
+Hasil pengamatan awal menunjukkan bahwa reflektor tetap berdiri pada posisi yang telah ditentukan selama periode pengamatan. Ketika terkena sorotan lampu kendaraan, stiker reflektif mampu memantulkan cahaya sehingga tepi dan tikungan jalan menjadi lebih mudah dikenali dalam kondisi minim cahaya.
+
+Pada bagian atas reflektor, mahasiswa juga mencantumkan tulisan "KKN 25 UIKA" sebagai identitas program. Selain menjadi penanda kegiatan, identitas tersebut diharapkan dapat menumbuhkan rasa memiliki masyarakat sehingga fasilitas yang telah dibuat dapat dijaga dan dirawat bersama.
+
+"Kami menyadari bahwa reflektor ini bukan solusi utama untuk seluruh persoalan keselamatan jalan. Namun, setidaknya ini bisa menjadi langkah awal yang sederhana untuk membantu pengendara mengenali tepi dan tikungan jalan pada malam hari. Kami berharap keberadaan reflektor ini dapat dijaga dan dirawat bersama oleh masyarakat setelah program KKN selesai."
+
+Kehadiran reflektor di sejumlah titik yang sebelumnya menjadi lokasi kecelakaan mendapat respons positif dari masyarakat. Mahasiswa KKN Kelompok 25 juga menyerahkan pedoman pemeliharaan sederhana kepada perangkat RW 01 agar kondisi tiang dan stiker reflektif dapat terus dijaga setelah masa pengabdian mahasiswa berakhir.
+
+Inovasi Sederhana, Dampak yang Diharapkan Berkelanjutan
+
+Bagi mahasiswa KKN Kelompok 25 UIKA Bogor, program ini bukan sekadar menyelesaikan agenda pengabdian. Program tersebut menjadi bentuk respons mahasiswa terhadap persoalan yang mereka temukan secara langsung di lingkungan masyarakat.
+
+Reflektor berbahan paralon dipilih sebagai alternatif keselamatan pasif berbiaya rendah yang tidak membutuhkan sumber energi listrik. Dengan memanfaatkan material sederhana, mahasiswa berupaya menghadirkan penanda visual tambahan pada ruas jalan yang minim penerangan.
+
+Meski demikian, mahasiswa menyadari bahwa keberadaan reflektor belum dapat diklaim secara kuantitatif mampu menurunkan angka kecelakaan. Evaluasi program masih dilakukan melalui pengamatan visual terhadap fungsi reflektor dan kestabilan struktur, bukan melalui pengukuran statistik kecelakaan atau pengujian kuantitatif menggunakan alat khusus.
+
+Karena itu, program ini lebih tepat dipandang sebagai langkah awal untuk membantu meningkatkan visibilitas pengguna jalan sekaligus bentuk kepedulian mahasiswa terhadap keselamatan masyarakat.
+
+Melalui inovasi tersebut, KKN Kelompok 25 UIKA Bogor berharap reflektor yang telah dipasang dapat terus dimanfaatkan dan dirawat oleh masyarakat. Program ini juga diharapkan dapat menjadi inspirasi bagi wilayah pedesaan lain yang menghadapi persoalan serupa.
+
+Pada akhirnya, pengabdian mahasiswa tidak selalu harus diwujudkan melalui teknologi yang kompleks. Di Desa Cinangneng, sebuah pipa paralon, campuran semen, pasir, kerikil, dan stiker reflektif menjadi bagian dari upaya sederhana mahasiswa untuk menjawab keresahan warga—sekaligus meninggalkan jejak manfaat yang dapat terus dirasakan setelah masa KKN berakhir.`,
+    penulis: ["Muhammad Haikal Haqoiq", "Tim KKN Kelompok 25"],
+    tanggal: "2026-08-25",
     cover: "/img/artikel/digitalisasi.svg",
     featured: true,
-    tag: ["pemerintahan", "digitalisasi", "pelayanan"],
-    lokasi: "Kantor Desa Cinangneng",
+    tag: ["inovasi", "keselamatan-jalan", "reflektor-paralon"],
+    lokasi: "RW 01, Desa Cinangneng",
   },
 ];
 
