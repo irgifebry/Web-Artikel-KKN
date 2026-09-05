@@ -1,5 +1,5 @@
 import { profilKelompok } from "@/data/kelompok";
-import { anggota, dosenPembimbing } from "@/data/anggota";
+import { dosenPembimbing } from "@/data/anggota";
 
 export const metadata = {
   title: "Profil Kelompok",
@@ -51,43 +51,6 @@ export default function ProfilPage() {
           <li key={p}>{p}</li>
         ))}
       </ol>
-
-      <h2 className="mt-10 font-serif text-2xl font-black border-b-2 border-ink pb-2">
-        Daftar Anggota ({anggota.length})
-      </h2>
-      <div className="mt-4 overflow-x-auto">
-        <table className="w-full text-left text-sm border-collapse">
-          <thead>
-            <tr className="border-b-2 border-ink text-[12px] uppercase tracking-wider text-muted">
-              <th className="py-2 pr-2 text-right w-10">No</th>
-              <th className="py-2 px-3">NPM</th>
-              <th className="py-2 px-3">Nama</th>
-              <th className="py-2 px-3">Fakultas</th>
-              <th className="py-2 px-2 text-center">Kode</th>
-              <th className="py-2 pl-3">Program Studi</th>
-            </tr>
-          </thead>
-          <tbody className="divide-y divide-rule">
-            {anggota.map((m, idx) => (
-              <tr key={m.nim} className="hover:bg-paper/50">
-                <td className="py-2.5 pr-2 text-right text-muted text-[12px]">{idx + 1}.</td>
-                <td className="py-2.5 px-3 font-mono text-[12px] text-muted">{m.nim}</td>
-                <td className="py-2.5 px-3 font-semibold">
-                  {m.nama}
-                  {m.peran && (
-                    <span className="ml-2 inline-block px-1.5 py-0.5 text-[10px] uppercase tracking-wider font-bold bg-accent text-paper rounded-sm">
-                      {m.peran}
-                    </span>
-                  )}
-                </td>
-                <td className="py-2.5 px-3 text-[13px]">{m.fakultas}</td>
-                <td className="py-2.5 px-2 text-center font-semibold text-[12px]">{m.kodeProdi}</td>
-                <td className="py-2.5 pl-3 font-medium text-[13px]">{m.prodi}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
 
       <h2 className="mt-10 font-serif text-2xl font-black border-b-2 border-ink pb-2">
         Kontak
