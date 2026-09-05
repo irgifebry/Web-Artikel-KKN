@@ -10,9 +10,6 @@ export const profilKelompok = {
   programUnggulan: [
     "Edukasi Pencegahan Stunting",
     "Digitalisasi Administrasi Desa",
-    "Literasi Keuangan UMKM",
-    "Kebun Sekolah Edukasi Pangan",
-    "Bank Sampah Unit RW 05",
   ],
   kontak: {
     email: "kkn25.cinangneng@uika-bogor.ac.id",
