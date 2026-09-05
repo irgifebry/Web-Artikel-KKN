@@ -2,26 +2,90 @@ import type { Artikel } from "@/types";
 
 export const artikel: Artikel[] = [
   {
-    slug: "edukasi-stunting-posyandu-balita",
+    slug: "program-ceria-smpit-yashoda",
     judul:
-      "Edukasi Pencegahan Stunting Melalui Posyandu Balita di Desa Cinangneng",
-    kicker: "KESEHATAN",
-    dek: "Intervensi pendidikan gizi ibu balita menurunkan angka risiko stunting sebesar 18 persen selama dua bulan program.",
-    isi: `Stunting masih menjadi tantangan kesehatan prioritas di Desa Cinangneng. Berdasarkan data Posyandu Dahlia per Agustus 2025, prevalensi stunting tercatat 14,2 persen, di atas ambang WHO 10 persen.
+      "KKN UIKA Bogor Kelompok 25 Hadirkan Program CERIA di SMPIT Yashoda, Dorong Siswa Jadi Cerdas, Berilmu, dan Beradab",
+    kicker: "PENDIDIKAN",
+    dek: "Program yang berlangsung pada 3–11 Agustus 2026 ini memadukan pendampingan pembelajaran, penguatan literasi, pembiasaan shalat dhuha, serta sosialisasi pendidikan dan adab bagi siswa SMPIT Yashoda.",
+    isi: `BOGOR — Mahasiswa Kuliah Kerja Nyata (KKN) Universitas Ibn Khaldun (UIKA) Bogor Kelompok 25 melaksanakan rangkaian Program CERIA (Cerdas, Berilmu, dan Beradab) di SMPIT Yashoda, RT 01/RW 01, Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
 
-Kelompok 25 KKN UIKA merancang program edukasi gizi terpadu yang menyasar ibu balita dan kader Posyandu. Sesi dilakukan dua kali seminggu selama delapan minggu dengan materi seimbang: pengukuran antropometri, praktik Pemberian Makanan Tambahan (PMT) berbasis bahan lokal, serta konseling menyusui.
+Kegiatan yang berlangsung pada 3–11 Agustus 2026 tersebut menjadi salah satu bentuk kontribusi mahasiswa KKN dalam mendukung proses pendidikan sekaligus mendorong penguatan karakter positif siswa di lingkungan sekolah.
 
-Hasil pre-test dan post-test menunjukkan peningkatan skor pengetahuan gizi dari 58 menjadi 84. Partisipasi ibu balita mencapai 92 persen dari 54 sasaran. Kader Posyandu juga melaporkan peningkatan kepercayaan diri saat melakukan skrining.
+Program CERIA dirancang dengan mengintegrasikan tiga aspek utama, yaitu Cerdas, Berilmu, dan Beradab. Ketiganya diwujudkan melalui pendampingan pembelajaran, penguatan literasi dasar, pembiasaan shalat dhuha, serta sosialisasi bertema "Ilmu Menerangi Masa Depan, Adab Menghiasi Kehidupan."
 
-"Tadinya kami takut salah ukur. Sekarang sudah bisa pakai pita LILA dan timbangan digital dengan benar," ujar Ibu Suryati, kader Posyandu Dahlia.
+Berawal dari Observasi Kondisi Sekolah
 
-Program direkomendasikan untuk dilanjutkan pada periode KKN berikutnya dengan penambahan modul sanitasi dan Air Bersih.`,
-    penulis: ["Aulia Rahman", "Siti Khadijah"],
-    tanggal: "2025-08-12",
+Sebelum menjalankan program, mahasiswa KKN melakukan observasi terhadap kondisi pendidikan di SMPIT Yashoda. Berdasarkan pengamatan, terdapat sejumlah kondisi yang menjadi perhatian, seperti keterbatasan tenaga pendidik dan fasilitas pembelajaran. Mahasiswa juga menemukan adanya kebutuhan pendampingan literasi dasar pada sebagian siswa.
+
+Temuan tersebut kemudian menjadi dasar bagi Kelompok 25 untuk menghadirkan kegiatan yang tidak hanya berfokus pada penyampaian materi, tetapi juga memberikan pendampingan secara langsung dan menyesuaikan dengan kebutuhan siswa.
+
+Pendampingan Pembelajaran di Berbagai Mata Pelajaran
+
+Aspek "Cerdas" dalam Program CERIA diwujudkan melalui pendampingan pembelajaran pada sejumlah mata pelajaran, yaitu Pendidikan Agama Islam (PAI), Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK), Ilmu Pengetahuan Sosial (IPS), Bahasa Inggris, serta Baca Tulis Al-Qur'an (BTQ).
+
+Mahasiswa KKN terlibat dalam proses pembelajaran dengan menyampaikan materi, mengadakan tanya jawab, mengajak siswa berdiskusi, serta menggunakan berbagai aktivitas sederhana untuk menjaga keterlibatan siswa.
+
+Wakil Ketua KKN Kelompok 25, Abdullah Ali Muhammad, mengatakan bahwa kegiatan tersebut dirancang agar mahasiswa tidak hanya hadir sebagai pengajar, tetapi juga sebagai pendamping yang dapat membangun interaksi positif dengan siswa.
+
+"Kami ingin kegiatan KKN ini tidak hanya berhenti pada kegiatan mengajar. Melalui Program CERIA, kami ingin mengajak siswa memahami bahwa kecerdasan dan ilmu perlu berjalan bersama dengan adab yang baik."
+
+Menurut Ali yang merupakan sapaan akrab dari Wakil Ketua KKN 25, keberhasilan belajar tidak hanya dapat dilihat dari nilai akademik. Keberanian bertanya, kemauan berdiskusi, kemampuan memahami materi, dan semangat untuk terus belajar juga menjadi bagian penting dalam proses pendidikan.
+
+Penguatan Literasi untuk Menumbuhkan Semangat Berilmu
+
+Program CERIA juga memberikan perhatian terhadap aspek "Berilmu" melalui penguatan literasi dan bimbingan belajar.
+
+Dalam kegiatan belajar, siswa didorong untuk membaca, memahami materi, menjawab pertanyaan, serta menyampaikan pendapat. Pendampingan diberikan terutama kepada siswa yang membutuhkan kesempatan tambahan dalam berinteraksi dengan bahan bacaan dan memahami materi.
+
+Mahasiswa berupaya membangun pemahaman bahwa ilmu bukan hanya diperlukan untuk memperoleh nilai di sekolah, tetapi juga menjadi bekal bagi siswa dalam menentukan dan mencapai masa depan mereka.
+
+Shalat Dhuha sebagai Bagian dari Pembiasaan Positif
+
+Selain kegiatan akademik, Kelompok 25 turut mendampingi pembiasaan shalat dhuha di lingkungan sekolah.
+
+Kegiatan tersebut menjadi bagian dari upaya membangun keteraturan dalam aktivitas siswa. Melalui pelaksanaan secara bersama-sama, siswa mendapatkan pengalaman untuk belajar mengenai ketepatan waktu, tata tertib, serta menjalankan ibadah secara tertib.
+
+Pembiasaan ini menjadi salah satu bentuk penerapan nilai "Beradab", bahwa pendidikan karakter tidak hanya disampaikan melalui teori, tetapi juga melalui praktik yang dilakukan secara konsisten.
+
+Sosialisasi "Ilmu Menerangi Masa Depan, Adab Menghiasi Kehidupan"
+
+Sebagai bagian dari penguatan karakter, mahasiswa KKN Kelompok 25 juga melaksanakan sosialisasi bertema "Ilmu Menerangi Masa Depan, Adab Menghiasi Kehidupan."
+
+Dalam kegiatan tersebut, siswa diajak memahami pentingnya ilmu dan bagaimana pengetahuan yang dimiliki perlu disertai dengan perilaku yang baik.
+
+Materi sosialisasi mencakup berbagai bentuk adab dalam kehidupan sehari-hari, seperti menghormati guru dan orang tua, menghargai teman, menjaga perkataan, bertanggung jawab terhadap tugas, serta menghindari perilaku yang dapat menyakiti orang lain.
+
+Untuk menciptakan suasana yang lebih aktif dan menyenangkan, sosialisasi dikemas melalui ice breaking, permainan edukatif, diskusi, serta kegiatan Pohon Harapan.
+
+Pohon Harapan dan Cita-Cita Siswa
+
+Salah satu kegiatan yang menjadi bagian dari sosialisasi adalah Pohon Harapan. Para siswa diberikan kesempatan untuk menuliskan cita-cita maupun harapan mereka, kemudian menempelkannya pada media yang telah disediakan.
+
+Kegiatan tersebut menjadi ruang refleksi bagi siswa untuk menghubungkan cita-cita mereka dengan pentingnya proses belajar. Melalui kegiatan ini, siswa diajak memahami bahwa masa depan membutuhkan proses, semangat belajar, dan sikap yang baik.
+
+Ali mengatakan bahwa kegiatan tersebut diharapkan dapat menumbuhkan keberanian siswa dalam menentukan cita-cita sekaligus memotivasi mereka untuk terus belajar.
+
+"Kami ingin mereka berani memiliki cita-cita dan memahami bahwa untuk mencapainya dibutuhkan proses. Belajar, disiplin, bertanggung jawab, dan menjaga adab merupakan bagian dari proses tersebut."
+
+Meninggalkan Pesan Pendidikan bagi Siswa
+
+Rangkaian Program CERIA yang dilaksanakan selama kegiatan KKN Kelompok 25 mengintegrasikan pembelajaran, pembiasaan, dan sosialisasi sebagai tiga unsur yang saling melengkapi.
+
+Pembelajaran menjadi ruang untuk mengembangkan pengetahuan dan kemampuan berpikir. Pembiasaan memberikan kesempatan kepada siswa untuk mempraktikkan nilai positif secara berulang. Sementara itu, sosialisasi menjadi ruang untuk memperkuat pemahaman dan refleksi mengenai hubungan antara ilmu dan adab.
+
+Bagi mahasiswa KKN Kelompok 25, kegiatan tersebut menjadi pengalaman sekaligus bentuk pengabdian langsung kepada masyarakat, khususnya dalam bidang pendidikan.
+
+Ali berharap nilai-nilai yang dibawa melalui Program CERIA dapat terus diterapkan oleh para siswa meskipun rangkaian kegiatan KKN telah berakhir.
+
+"Harapan kami, apa yang sudah kami lakukan bersama siswa tidak berhenti ketika kegiatan KKN selesai. Semoga semangat belajar, kedisiplinan, dan adab yang baik dapat terus mereka bawa dalam kehidupan sehari-hari."
+
+Melalui Program CERIA, KKN Universitas Ibn Khaldun Bogor Kelompok 25 berupaya memberikan kontribusi bagi lingkungan pendidikan di SMPIT Yashoda. Semangat Cerdas, Berilmu, dan Beradab diharapkan dapat menjadi bekal bagi siswa untuk terus belajar, berkembang, dan mempersiapkan masa depan dengan karakter yang baik.`,
+    penulis: ["Abdullah Ali Muhammad", "Tim KKN Kelompok 25"],
+    tanggal: "2026-08-11",
     cover: "/img/artikel/stunting.svg",
     featured: true,
-    tag: ["kesehatan", "posyandu", "gizi"],
-    lokasi: "Posyandu Dahlia, RW 03",
+    tag: ["pendidikan", "ceria", "smpit-yashoda"],
+    lokasi: "SMPIT Yashoda, Desa Cinangneng",
   },
   {
     slug: "digitalisasi-administrasi-desa",
@@ -35,11 +99,11 @@ Bersama perangkat desa, tim KKN 25 membangun prototipe sistem informasi berbasis
 
 Indikator keberhasilan: waktu rata-rata penerbitan surat keterangan turun dari 72 jam menjadi 30 menit. Arsip digital mengurangi ruang penyimpanan fisik hingga 40 persen.
 
-Kepala Desa Cinangneng, H. Maman Suparman, menyampaikan apresiasi. "Ini pondasi awal. Tahun depan kami usulkan ke kecamatan untuk pengembangan lebih lanjut," ujarnya.
+Kepala Desa Cinangneng menyampaikan apresiasi. "Ini pondasi awal. Tahun depan kami usulkan ke kecamatan untuk pengembangan lebih lanjut," ujarnya.
 
 Replikasi sistem di tiga desa tetangga sedang dalam tahap diskusi awal.`,
-    penulis: ["Dimas Pratama", "Naufal Akbar"],
-    tanggal: "2025-08-20",
+    penulis: ["Irgi Febryansyah", "Muhammad Faiz Hilman"],
+    tanggal: "2026-08-20",
     cover: "/img/artikel/digitalisasi.svg",
     featured: true,
     tag: ["pemerintahan", "digitalisasi", "pelayanan"],
