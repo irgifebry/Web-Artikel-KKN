@@ -42,7 +42,7 @@ export function Footer() {
             </ul>
           </div>
         </div>
-        <div className="mt-8 flex flex-col sm:flex-row items-center sm:items-center justify-between gap-2 border-t border-rule pt-4 text-[11px] uppercase tracking-wider text-muted text-center sm:text-left">
+        <div className="mt-8 flex items-center justify-center border-t border-rule pt-4 text-[11px] uppercase tracking-wider text-muted text-center">
           <div>
             ©2026 JejakDiDesa — {profilKelompok.periode}
           </div>

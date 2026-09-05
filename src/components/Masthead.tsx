@@ -6,10 +6,10 @@ import { Menu, X } from "lucide-react";
 
 const nav = [
   { href: "/", label: "Beranda" },
-  { href: "/artikel", label: "Artikel" },
-  { href: "/profil", label: "Profil" },
+  { href: "/artikel", label: "Jejak Kami" },
   { href: "/galeri", label: "Galeri" },
   { href: "/anggota", label: "DPL & Anggota" },
+  { href: "/profil", label: "Profil" },
 ];
 
 const today = new Date().toLocaleDateString("id-ID", {

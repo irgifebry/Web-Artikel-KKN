@@ -25,12 +25,12 @@ export const metadata: Metadata = {
     template: "%s — KKN 25 Cinangneng",
   },
   description:
-    "Laporan dan artikel ilmiah hasil Kuliah Kerja Nyata Kelompok 25 Universitas Ibn Khaldun di Desa Cinangneng, Kabupaten Bogor, 2025.",
+    "Laporan dan kegiatan hasil Kuliah Kerja Nyata Kelompok 25 Universitas Ibn Khaldun di Desa Cinangneng, Kabupaten Bogor, 2025.",
   metadataBase: new URL("https://kkn25-cinangneng.example.com"),
   openGraph: {
     title: "KKN 25 Desa Cinangneng — Universitas Ibn Khaldun",
     description:
-      "Artikel ilmiah pilihan hasil pengabdian masyarakat KKN 25 UIKA di Desa Cinangneng.",
+      "Kegiatan pilihan hasil pengabdian masyarakat KKN 25 UIKA di Desa Cinangneng.",
     type: "website",
     locale: "id_ID",
   },

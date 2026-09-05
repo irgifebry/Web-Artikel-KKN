@@ -42,4 +42,5 @@ export const dosenPembimbing = {
   nama: "Dr. Yeni Raini, M.Pd., CPTNA, CAIP.",
   nip: "1407098901",
   prodi: "Dosen Pembimbing Lapangan",
+  foto: "/img/dpl/dpl.png",
 };

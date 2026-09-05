@@ -59,6 +59,7 @@ export function AnggotaGrid({ anggota }: { anggota: Anggota[] }) {
                           alt={m.nama}
                           fill
                           sizes="56px"
+                          loading="lazy"
                           className="object-cover group-hover:scale-110 transition-transform duration-300"
                         />
                       </button>
