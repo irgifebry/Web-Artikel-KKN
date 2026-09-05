@@ -80,7 +80,7 @@ Ali berharap nilai-nilai yang dibawa melalui Program CERIA dapat terus diterapka
 "Harapan kami, apa yang sudah kami lakukan bersama siswa tidak berhenti ketika kegiatan KKN selesai. Semoga semangat belajar, kedisiplinan, dan adab yang baik dapat terus mereka bawa dalam kehidupan sehari-hari."
 
 Melalui Program CERIA, KKN Universitas Ibn Khaldun Bogor Kelompok 25 berupaya memberikan kontribusi bagi lingkungan pendidikan di SMPIT Yashoda. Semangat Cerdas, Berilmu, dan Beradab diharapkan dapat menjadi bekal bagi siswa untuk terus belajar, berkembang, dan mempersiapkan masa depan dengan karakter yang baik.`,
-    penulis: ["Abdullah Ali Muhammad", "Tim KKN Kelompok 25"],
+    penulis: ["Abdullah Ali Muhammad", "Epa Dewanti", "Indah Laudina", "Siti Maemunah", "Aldi Rahman", "Dr. Yeni Raini, M.Pd."],
     tanggal: "2026-08-11",
     cover: "/img/artikel/stunting.svg",
     featured: true,
@@ -139,14 +139,14 @@ Bagi mahasiswa KKN Kelompok 25 UIKA Bogor, program ini bukan sekadar menyelesaik
 
 Reflektor berbahan paralon dipilih sebagai alternatif keselamatan pasif berbiaya rendah yang tidak membutuhkan sumber energi listrik. Dengan memanfaatkan material sederhana, mahasiswa berupaya menghadirkan penanda visual tambahan pada ruas jalan yang minim penerangan.
 
-Meski demikian, mahasiswa menyadari bahwa keberadaan reflektor belum dapat diklaim secara kuantitatif mampu menurunkan angka kecelakaan. Evaluasi program masih dilakukan melalui pengamatan visual terhadap fungsi reflektor dan kestabilan struktur, bukan melalui pengukuran statistik kecelakaan atau pengujian kuantitatif menggunakan alat khusus.
+Meski dimiliki oleh berbagai pihak, mahasiswa menyadari bahwa keberadaan reflektor belum dapat diklaim secara kuantitatif mampu menurunkan angka kecelakaan. Evaluasi program masih dilakukan melalui pengamatan visual terhadap fungsi reflektor dan kestabilan struktur, bukan melalui pengukuran statistik kecelakaan atau pengujian kuantitatif menggunakan alat khusus.
 
 Karena itu, program ini lebih tepat dipandang sebagai langkah awal untuk membantu meningkatkan visibilitas pengguna jalan sekaligus bentuk kepedulian mahasiswa terhadap keselamatan masyarakat.
 
 Melalui inovasi tersebut, KKN Kelompok 25 UIKA Bogor berharap reflektor yang telah dipasang dapat terus dimanfaatkan dan dirawat oleh masyarakat. Program ini juga diharapkan dapat menjadi inspirasi bagi wilayah pedesaan lain yang menghadapi persoalan serupa.
 
 Pada akhirnya, pengabdian mahasiswa tidak selalu harus diwujudkan melalui teknologi yang kompleks. Di Desa Cinangneng, sebuah pipa paralon, campuran semen, pasir, kerikil, dan stiker reflektif menjadi bagian dari upaya sederhana mahasiswa untuk menjawab keresahan warga—sekaligus meninggalkan jejak manfaat yang dapat terus dirasakan setelah masa KKN berakhir.`,
-    penulis: ["Muhammad Haikal Haqoiq", "Tim KKN Kelompok 25"],
+    penulis: ["Helida Zahra Ummun", "Irgi Febryansyah", "Jibran Khairullah", "Muhammad Haikal Haqoiq", "Muhammad Irfan Jiddan", "Muhammad Yusuf Adbullah"],
     tanggal: "2026-08-25",
     cover: "/img/artikel/digitalisasi.svg",
     featured: true,
