@@ -47,11 +47,13 @@ export function Masthead() {
             <button
               type="button"
               onClick={() => setIsOpen(!isOpen)}
-              className="sm:hidden p-1 -ml-1 text-ink focus:outline-none"
+              className="sm:hidden p-1 -ml-1 text-ink focus:outline-none transition-transform duration-300 active:scale-95"
               aria-label={isOpen ? "Tutup menu" : "Buka menu"}
               aria-expanded={isOpen}
             >
-              {isOpen ? <X size={22} /> : <Menu size={22} />}
+              <div className={`transition-transform duration-300 ${isOpen ? "rotate-90" : "rotate-0"}`}>
+                {isOpen ? <X size={22} /> : <Menu size={22} />}
+              </div>
             </button>
             <ul className="hidden sm:flex gap-6 text-[12px] uppercase tracking-wider font-semibold">
               {nav.map((n) => (
@@ -65,21 +67,36 @@ export function Masthead() {
           </div>
 
           {/* Mobile menu dropdown */}
-          {isOpen && (
-            <ul className="sm:hidden mt-2 pt-2 border-t border-rule space-y-2 text-[13px] uppercase tracking-wider font-semibold text-center animate-slideDown">
-              {nav.map((n) => (
-                <li key={n.href}>
-                  <Link
-                    href={n.href}
-                    onClick={() => setIsOpen(false)}
-                    className="block py-1.5 hover:text-accent"
+          <div
+            className={`grid sm:hidden transition-all duration-300 ease-in-out ${
+              isOpen
+                ? "grid-rows-[1fr] opacity-100 mt-2 pt-2 border-t border-rule"
+                : "grid-rows-[0fr] opacity-0 mt-0 pt-0 border-t-0"
+            }`}
+          >
+            <div className="overflow-hidden">
+              <ul className="space-y-2 text-[13px] uppercase tracking-wider font-semibold text-center pb-1">
+                {nav.map((n, i) => (
+                  <li
+                    key={n.href}
+                    className={`transition-all duration-300 delay-[${i * 50}ms] ${
+                      isOpen
+                        ? "translate-y-0 opacity-100"
+                        : "-translate-y-2 opacity-0"
+                    }`}
                   >
-                    {n.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          )}
+                    <Link
+                      href={n.href}
+                      onClick={() => setIsOpen(false)}
+                      className="block py-1.5 hover:text-accent active:text-accent"
+                    >
+                      {n.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </nav>
       </div>
     </header>
