@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# KKN 25 Desa Cinangneng — UIKA
 
-## Getting Started
+Situs berita laporan Kuliah Kerja Nyata Kelompok 25 Universitas Ibn Khaldun
+Bogor di Desa Cinangneng, Kabupaten Bogor, 2025.
 
-First, run the development server:
+Lima artikel ilmiah, profil kelompok, galeri, dan direktori anggota.
+Look editorial mengikuti idiom New York Times (serif heading, sans body,
+accent merah, header solid hitam).
+
+## Stack
+
+- Next.js 14 (App Router) + TypeScript strict
+- Tailwind CSS 3
+- Static export (`output: "export"`)
+- Lucide icons
+- Google Fonts: Source Serif 4 + Source Sans 3
+
+## Develop
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Build & deploy
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build    # produces ./out
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Deploy `./out/` ke:
 
-## Learn More
+- **GitHub Pages**: push ke branch `gh-pages`, atau gunakan `actions-gh-pages`.
+- **Netlify**: drag folder `out` ke dashboard Netlify (Instant Deploy).
 
-To learn more about Next.js, take a look at the following resources:
+Catatan `next.config.mjs`: `trailingSlash: true` agar path Next.js cocok
+dengan host statis.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Struktur
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+├── app/          # Next.js routes
+├── components/   # Masthead, Footer, ArticleCard, FeaturedHero, Komentar
+├── data/         # artikel.ts, anggota.ts, galeri.ts, kelompok.ts
+├── lib/          # format.ts
+└── types/        # shared types
+public/
+├── img/          # artikel + galeri placeholders (SVG)
+├── favicon.svg
+├── robots.txt
+└── sitemap.xml
+```
 
-## Deploy on Vercel
+## Lisensi & kredit
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Konten artikel © KKN 25 UIKA 2025. Placeholder gambar adalah SVG original.
