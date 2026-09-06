@@ -28,10 +28,10 @@ export const anggota: Anggota[] = [
   { nim: "231105020005", nama: "Muhammad Yusuf Adbullah", fakultas: "Fakultas Agama Islam", kodeProdi: "HKI", prodi: "Hukum Keluarga Islam", divisi: "Acara", foto: "/img/anggota/yusuf.png" },
   { nim: "231106011051", nama: "Muhammad Haikal Haqoiq", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Acara", foto: "/img/anggota/haikal.png" },
   { nim: "231106011064", nama: "Aldi Rahman", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Acara", foto: "/img/anggota/aldi.png" },
-  { nim: "231106030851", nama: "Andara Goestyawan", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TE", prodi: "Teknik Elektro", divisi: "Acara", foto: "/img/anggota/andara.png" },
 
   // Logistik
   { nim: "231105081142", nama: "Muhammad Musa Arsyad", fakultas: "Fakultas Agama Islam", kodeProdi: "IAT", prodi: "Ilmu Al-Qur'an dan Tafsir", divisi: "Logistik", peran: "Koordinator", foto: "/img/anggota/musa.JPG" },
+  { nim: "231106030851", nama: "Andara Goestyawan", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TE", prodi: "Teknik Elektro", divisi: "Logistik", foto: "/img/anggota/andara.png" },
   { nim: "231104030356", nama: "Adinda Aghnia Fatihin", fakultas: "Fakultas Ekonomi dan Bisnis", kodeProdi: "BD", prodi: "Bisnis Digital", divisi: "Logistik", foto: "/img/anggota/adinda.JPG" },
   { nim: "231104011303", nama: "Epa Dewanti", fakultas: "Fakultas Ekonomi dan Bisnis", kodeProdi: "MA", prodi: "Manajemen", divisi: "Logistik", foto: "/img/anggota/epa.JPG" },
   { nim: "231102031378", nama: "Tiara Bilqis", fakultas: "Fakultas Keguruan dan Ilmu Pendidikan", kodeProdi: "TP", prodi: "Teknologi Pendidikan", divisi: "Logistik", foto: "/img/anggota/tiara.JPG" },
