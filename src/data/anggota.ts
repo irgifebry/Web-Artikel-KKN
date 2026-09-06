@@ -21,14 +21,14 @@ export const anggota: Anggota[] = [
   { nim: "231105010258", nama: "Ahmad Supriyadi", fakultas: "Fakultas Agama Islam", kodeProdi: "PAI", prodi: "Pendidikan Agama Islam", divisi: "Humas", foto: "/img/anggota/supriyadi.JPG" },
 
   // Acara
-  { nim: "231103010578", nama: "Husna Gibran Maulana", fakultas: "Fakultas Hukum", kodeProdi: "IH", prodi: "Ilmu Hukum", divisi: "Acara", peran: "Koordinator" },
+  { nim: "231103010578", nama: "Husna Gibran Maulana", fakultas: "Fakultas Hukum", kodeProdi: "IH", prodi: "Ilmu Hukum", divisi: "Acara", peran: "Koordinator", foto: "/img/anggota/gibran.png" },
   { nim: "231104011260", nama: "Siti Maemunah", fakultas: "Fakultas Ekonomi dan Bisnis", kodeProdi: "MA", prodi: "Manajemen", divisi: "Acara", foto: "/img/anggota/siti.JPG" },
   { nim: "231105041110", nama: "Alivia Zahra", fakultas: "Fakultas Agama Islam", kodeProdi: "ES", prodi: "Ekonomi Syariah", divisi: "Acara", foto: "/img/anggota/alivia.jpeg" },
   { nim: "231104011288", nama: "Indah Laudina", fakultas: "Fakultas Ekonomi dan Bisnis", kodeProdi: "MA", prodi: "Manajemen", divisi: "Acara", foto: "/img/anggota/indah.JPG" },
-  { nim: "231105020005", nama: "Muhammad Yusuf Adbullah", fakultas: "Fakultas Agama Islam", kodeProdi: "HKI", prodi: "Hukum Keluarga Islam", divisi: "Acara" },
-  { nim: "231106011051", nama: "Muhammad Haikal Haqoiq", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Acara" },
-  { nim: "231106011064", nama: "Aldi Rahman", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Acara" },
-  { nim: "231106030851", nama: "Andara Goestyawan", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TE", prodi: "Teknik Elektro", divisi: "Acara" },
+  { nim: "231105020005", nama: "Muhammad Yusuf Adbullah", fakultas: "Fakultas Agama Islam", kodeProdi: "HKI", prodi: "Hukum Keluarga Islam", divisi: "Acara", foto: "/img/anggota/yusuf.png" },
+  { nim: "231106011051", nama: "Muhammad Haikal Haqoiq", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Acara", foto: "/img/anggota/haikal.png" },
+  { nim: "231106011064", nama: "Aldi Rahman", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Acara", foto: "/img/anggota/aldi.png" },
+  { nim: "231106030851", nama: "Andara Goestyawan", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TE", prodi: "Teknik Elektro", divisi: "Acara", foto: "/img/anggota/andara.png" },
 
   // Logistik
   { nim: "231105081142", nama: "Muhammad Musa Arsyad", fakultas: "Fakultas Agama Islam", kodeProdi: "IAT", prodi: "Ilmu Al-Qur'an dan Tafsir", divisi: "Logistik", peran: "Koordinator", foto: "/img/anggota/musa.JPG" },

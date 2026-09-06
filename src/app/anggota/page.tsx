@@ -10,7 +10,7 @@ export default function AnggotaPage() {
   return (
     <div className="container py-10">
       <header className="border-b-2 border-ink pb-4 mb-8">
-        <div className="kicker">Struktur Organisasi</div>
+        <div className="kicker">Struktur Kelompok</div>
         <h1 className="mt-1 font-serif text-4xl font-black">DPL & Anggota Kelompok ({anggota.length})</h1>
       </header>
 

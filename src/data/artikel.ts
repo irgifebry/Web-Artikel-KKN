@@ -168,7 +168,13 @@ Mendorong Kemandirian Ekonomi Desa
 Pendampingan ini diharapkan menjadi pemicu semangat bagi pelaku UMKM di Desa Cinangneng untuk terus berinovasi dalam mengelola bisnis mandiri secara profesional.
 
 Melalui sinergi antara mahasiswa dan pelaku usaha lokal, KKN UIKA Bogor Kelompok 25 berkomitmen mendukung pertumbuhan ekonomi desa yang adaptif terhadap perkembangan era digital.`,
-    penulis: ["Muhammad Faiz Hilman", "Tim KKN Kelompok 25"],
+    penulis: [
+      "Muhammad Faiz Hilman",
+      "Andara Goestyawan",
+      "Rara Lutfia Asyira",
+      "Linta Asria Rumidha",
+      "Husna Gibran Maulana",
+    ],
     tanggal: "2026-08-28",
     cover: "/img/artikel/umkm-shopee.jpg",
     featured: false,

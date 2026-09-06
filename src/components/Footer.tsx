@@ -44,7 +44,7 @@ export function Footer() {
         </div>
         <div className="mt-8 flex items-center justify-center border-t border-rule pt-4 text-[11px] uppercase tracking-wider text-muted text-center">
           <div>
-            ©2026 JejakDiDesa — {profilKelompok.periode}
+            ©2026 JejakDiDesa
           </div>
         </div>
       </div>
