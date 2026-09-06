@@ -110,7 +110,7 @@ export default function DetailArtikel({
             return (
               <h2
                 key={i}
-                className="mt-8 mb-3 font-sans text-xl font-bold text-ink"
+                className="mt-8 mb-3 font-serif text-2xl font-bold text-ink"
               >
                 {p}
               </h2>
