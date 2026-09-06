@@ -6,6 +6,25 @@ import { initials } from "@/lib/format";
 import type { Anggota } from "@/types";
 import { X } from "lucide-react";
 
+type DPL = {
+  nama: string;
+  nip: string;
+  prodi: string;
+  foto?: string;
+};
+
+type ModalPerson = {
+  nama: string;
+  foto: string;
+  peran?: string;
+  divisi?: string;
+  idLabel: string; // "NPM" atau "NIDN"
+  idValue: string;
+  prodi?: string;
+  kodeProdi?: string;
+  fakultas?: string;
+};
+
 const DIVISI_LIST: { id: NonNullable<Anggota["divisi"]>; nama: string; deskripsi: string }[] = [
   { id: "BPH", nama: "Badan Pengurus Harian (BPH)", deskripsi: "Pengarah dan penanggung jawab utama kegiatan KKN" },
   { id: "PDD", nama: "Publikasi, Dekorasi & Dokumentasi (PDD)", deskripsi: "Pengelola konten digital, fotografi, dan media publikasi" },
@@ -14,21 +33,74 @@ const DIVISI_LIST: { id: NonNullable<Anggota["divisi"]>; nama: string; deskripsi
   { id: "Logistik", nama: "Divisi Logistik & Perlengkapan", deskripsi: "Penanggung jawab operasional, konsumsi, dan sarana" },
 ];
 
-export function AnggotaGrid({ anggota }: { anggota: Anggota[] }) {
-  const [selectedAnggota, setSelectedAnggota] = useState<Anggota | null>(null);
+export function AnggotaGrid({
+  anggota,
+  dosenPembimbing,
+}: {
+  anggota: Anggota[];
+  dosenPembimbing?: DPL;
+}) {
+  const [selectedPerson, setSelectedPerson] = useState<ModalPerson | null>(null);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setSelectedAnggota(null);
+      if (e.key === "Escape") setSelectedPerson(null);
     };
-    if (selectedAnggota) {
+    if (selectedPerson) {
       window.addEventListener("keydown", handleKeyDown);
     }
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [selectedAnggota]);
+  }, [selectedPerson]);
 
   return (
     <>
+      {dosenPembimbing && (
+        <section className="mb-10 border-b-2 border-ink pb-6 flex flex-col sm:flex-row items-center sm:items-start gap-6">
+          {dosenPembimbing.foto ? (
+            <button
+              type="button"
+              onClick={() =>
+                setSelectedPerson({
+                  nama: dosenPembimbing.nama,
+                  foto: dosenPembimbing.foto!,
+                  peran: "Dosen Pembimbing Lapangan",
+                  idLabel: "NIDN",
+                  idValue: dosenPembimbing.nip,
+                  prodi: dosenPembimbing.prodi,
+                })
+              }
+              className="relative shrink-0 w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden border-2 border-ink bg-rule shadow-sm focus:outline-none focus:ring-2 focus:ring-accent cursor-pointer group transition-transform duration-200 active:scale-90 hover:scale-105"
+              title="Klik untuk memperbesar foto DPL & lihat detail"
+            >
+              <Image
+                src={dosenPembimbing.foto}
+                alt={dosenPembimbing.nama}
+                fill
+                sizes="(max-width: 640px) 112px, 128px"
+                loading="lazy"
+                className="object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+            </button>
+          ) : (
+            <div
+              aria-hidden="true"
+              className="shrink-0 grid place-items-center w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-ink text-paper font-serif text-2xl font-bold"
+            >
+              {initials(dosenPembimbing.nama)}
+            </div>
+          )}
+          <div className="text-center sm:text-left">
+            <div className="kicker">Dosen Pembimbing Lapangan</div>
+            <p className="mt-2 font-serif text-2xl font-bold">
+              {dosenPembimbing.nama}
+            </p>
+            <p className="text-[13px] text-muted mt-0.5">
+              NIDN {dosenPembimbing.nip}
+            </p>
+          </div>
+        </section>
+      )}
+
       <div className="space-y-12">
         {DIVISI_LIST.map((div) => {
           const anggotaDivisi = anggota.filter((m) => m.divisi === div.id);
@@ -50,7 +122,19 @@ export function AnggotaGrid({ anggota }: { anggota: Anggota[] }) {
                     {m.foto ? (
                       <button
                         type="button"
-                        onClick={() => setSelectedAnggota(m)}
+                        onClick={() =>
+                          setSelectedPerson({
+                            nama: m.nama,
+                            foto: m.foto!,
+                            peran: m.peran,
+                            divisi: m.divisi,
+                            idLabel: "NPM",
+                            idValue: m.nim,
+                            prodi: m.prodi,
+                            kodeProdi: m.kodeProdi,
+                            fakultas: m.fakultas,
+                          })
+                        }
                         className="relative shrink-0 w-14 h-14 rounded-full overflow-hidden border border-rule bg-rule focus:outline-none focus:ring-2 focus:ring-accent cursor-pointer group transition-transform duration-200 active:scale-90 hover:scale-105"
                         title="Klik untuk memperbesar foto & lihat detail"
                       >
@@ -95,10 +179,10 @@ export function AnggotaGrid({ anggota }: { anggota: Anggota[] }) {
       </div>
 
       {/* Modal Lightbox Preview dengan Data Lengkap */}
-      {selectedAnggota && selectedAnggota.foto && (
+      {selectedPerson && selectedPerson.foto && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/80 backdrop-blur-sm animate-fadeIn"
-          onClick={() => setSelectedAnggota(null)}
+          onClick={() => setSelectedPerson(null)}
         >
           <div
             className="relative bg-paper border-2 border-ink p-6 max-w-sm w-full rounded-lg shadow-2xl animate-popIn"
@@ -106,7 +190,7 @@ export function AnggotaGrid({ anggota }: { anggota: Anggota[] }) {
           >
             <button
               type="button"
-              onClick={() => setSelectedAnggota(null)}
+              onClick={() => setSelectedPerson(null)}
               className="absolute top-3 right-3 p-1.5 text-ink hover:text-accent focus:outline-none transition-colors"
               aria-label="Tutup modal"
             >
@@ -116,8 +200,8 @@ export function AnggotaGrid({ anggota }: { anggota: Anggota[] }) {
             <div className="flex flex-col items-center text-center">
               <div className="relative w-48 h-48 sm:w-60 sm:h-60 rounded-full overflow-hidden border-4 border-ink shadow-md mb-4 bg-rule">
                 <Image
-                  src={selectedAnggota.foto}
-                  alt={selectedAnggota.nama}
+                  src={selectedPerson.foto}
+                  alt={selectedPerson.nama}
                   fill
                   sizes="(max-width: 640px) 192px, 240px"
                   className="object-cover"
@@ -125,34 +209,41 @@ export function AnggotaGrid({ anggota }: { anggota: Anggota[] }) {
                 />
               </div>
 
-              <h3 className="font-serif text-2xl font-black text-ink">{selectedAnggota.nama}</h3>
+              <h3 className="font-serif text-2xl font-black text-ink">{selectedPerson.nama}</h3>
 
               <div className="flex flex-wrap justify-center gap-1.5 mt-2">
-                {selectedAnggota.peran && (
+                {selectedPerson.peran && (
                   <span className="px-2 py-0.5 text-[11px] uppercase tracking-wider font-bold bg-accent text-paper rounded-sm">
-                    {selectedAnggota.peran}
+                    {selectedPerson.peran}
                   </span>
                 )}
-                {selectedAnggota.divisi && (
+                {selectedPerson.divisi && (
                   <span className="px-2 py-0.5 text-[11px] uppercase tracking-wider font-bold border border-ink text-ink rounded-sm">
-                    Divisi {selectedAnggota.divisi}
+                    Divisi {selectedPerson.divisi}
                   </span>
                 )}
               </div>
 
               <div className="mt-4 w-full border-t border-rule pt-3 text-left space-y-1.5 text-xs">
                 <div className="flex justify-between py-0.5 border-b border-rule/60">
-                  <span className="text-muted">NPM:</span>
-                  <span className="font-mono font-bold text-ink">{selectedAnggota.nim}</span>
+                  <span className="text-muted">{selectedPerson.idLabel}:</span>
+                  <span className="font-mono font-bold text-ink">{selectedPerson.idValue}</span>
                 </div>
-                <div className="flex justify-between py-0.5 border-b border-rule/60">
-                  <span className="text-muted">Program Studi:</span>
-                  <span className="font-semibold text-ink text-right">[{selectedAnggota.kodeProdi}] {selectedAnggota.prodi}</span>
-                </div>
-                <div className="flex justify-between py-0.5">
-                  <span className="text-muted">Fakultas:</span>
-                  <span className="font-medium text-ink text-right">{selectedAnggota.fakultas}</span>
-                </div>
+                {selectedPerson.prodi && (
+                  <div className="flex justify-between py-0.5 border-b border-rule/60">
+                    <span className="text-muted">Program Studi:</span>
+                    <span className="font-semibold text-ink text-right">
+                      {selectedPerson.kodeProdi ? `[${selectedPerson.kodeProdi}] ` : ""}
+                      {selectedPerson.prodi}
+                    </span>
+                  </div>
+                )}
+                {selectedPerson.fakultas && (
+                  <div className="flex justify-between py-0.5">
+                    <span className="text-muted">Fakultas:</span>
+                    <span className="font-medium text-ink text-right">{selectedPerson.fakultas}</span>
+                  </div>
+                )}
               </div>
             </div>
           </div>

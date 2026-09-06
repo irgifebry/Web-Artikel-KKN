@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 
 const nav = [
@@ -21,6 +22,12 @@ const today = new Date().toLocaleDateString("id-ID", {
 
 export function Masthead() {
   const [isOpen, setIsOpen] = useState(false);
+  const pathname = usePathname();
+
+  const isActive = (href: string) => {
+    if (href === "/") return pathname === "/";
+    return pathname.startsWith(href);
+  };
 
   return (
     <header className="border-b-2 border-ink bg-paper sticky top-0 z-30">
@@ -56,13 +63,23 @@ export function Masthead() {
               </div>
             </button>
             <ul className="hidden sm:flex gap-6 text-[12px] uppercase tracking-wider font-semibold">
-              {nav.map((n) => (
-                <li key={n.href}>
-                  <Link href={n.href} className="hover:text-accent">
-                    {n.label}
-                  </Link>
-                </li>
-              ))}
+              {nav.map((n) => {
+                const active = isActive(n.href);
+                return (
+                  <li key={n.href}>
+                    <Link
+                      href={n.href}
+                      className={`relative py-1 transition-colors ${
+                        active
+                          ? "text-accent font-bold border-b-2 border-accent"
+                          : "text-ink hover:text-accent"
+                      }`}
+                    >
+                      {n.label}
+                    </Link>
+                  </li>
+                );
+              })}
             </ul>
           </div>
 
@@ -76,24 +93,31 @@ export function Masthead() {
           >
             <div className="overflow-hidden">
               <ul className="space-y-2 text-[13px] uppercase tracking-wider font-semibold text-center pb-1">
-                {nav.map((n, i) => (
-                  <li
-                    key={n.href}
-                    className={`transition-all duration-300 delay-[${i * 50}ms] ${
-                      isOpen
-                        ? "translate-y-0 opacity-100"
-                        : "-translate-y-2 opacity-0"
-                    }`}
-                  >
-                    <Link
-                      href={n.href}
-                      onClick={() => setIsOpen(false)}
-                      className="block py-1.5 hover:text-accent active:text-accent"
+                {nav.map((n, i) => {
+                  const active = isActive(n.href);
+                  return (
+                    <li
+                      key={n.href}
+                      className={`transition-all duration-300 delay-[${i * 50}ms] ${
+                        isOpen
+                          ? "translate-y-0 opacity-100"
+                          : "-translate-y-2 opacity-0"
+                      }`}
                     >
-                      {n.label}
-                    </Link>
-                  </li>
-                ))}
+                      <Link
+                        href={n.href}
+                        onClick={() => setIsOpen(false)}
+                        className={`block py-1.5 transition-colors ${
+                          active
+                            ? "text-accent font-bold underline underline-offset-4 decoration-2 decoration-accent"
+                            : "hover:text-accent active:text-accent"
+                        }`}
+                      >
+                        {n.label}
+                      </Link>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           </div>

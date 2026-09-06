@@ -23,7 +23,7 @@ export const anggota: Anggota[] = [
   // Acara
   { nim: "231103010578", nama: "Husna Gibran Maulana", fakultas: "Fakultas Hukum", kodeProdi: "IH", prodi: "Ilmu Hukum", divisi: "Acara", peran: "Koordinator" },
   { nim: "231104011260", nama: "Siti Maemunah", fakultas: "Fakultas Ekonomi dan Bisnis", kodeProdi: "MA", prodi: "Manajemen", divisi: "Acara", foto: "/img/anggota/siti.JPG" },
-  { nim: "231105041110", nama: "Alivia Zahra", fakultas: "Fakultas Agama Islam", kodeProdi: "ES", prodi: "Ekonomi Syariah", divisi: "Acara", foto: "/img/anggota/alivia.JPG" },
+  { nim: "231105041110", nama: "Alivia Zahra", fakultas: "Fakultas Agama Islam", kodeProdi: "ES", prodi: "Ekonomi Syariah", divisi: "Acara", foto: "/img/anggota/alivia.jpeg" },
   { nim: "231104011288", nama: "Indah Laudina", fakultas: "Fakultas Ekonomi dan Bisnis", kodeProdi: "MA", prodi: "Manajemen", divisi: "Acara", foto: "/img/anggota/indah.JPG" },
   { nim: "231105020005", nama: "Muhammad Yusuf Adbullah", fakultas: "Fakultas Agama Islam", kodeProdi: "HKI", prodi: "Hukum Keluarga Islam", divisi: "Acara" },
   { nim: "231106011051", nama: "Muhammad Haikal Haqoiq", fakultas: "Fakultas Teknik dan Sains", kodeProdi: "TS", prodi: "Teknik Sipil", divisi: "Acara" },

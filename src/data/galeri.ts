@@ -62,7 +62,7 @@ export const galeriMingguan: GaleriMinggu[] = [
         tanggal: "2026-08-01",
       },
       {
-        src: "/img/galeri/m1_image21.jpeg",
+        src: "/img/galeri/m1_image22.jpeg",
         alt: "Silaturahmi dan pemetaan bersama pengurus RW 03",
         caption: "Silaturahmi & Pemetaan Potensi Lingkungan RW 03",
         tanggal: "2026-08-02",
@@ -177,7 +177,7 @@ export const galeriMingguan: GaleriMinggu[] = [
         tanggal: "2026-08-15",
       },
       {
-        src: "/img/galeri/m2_image29.jpeg",
+        src: "/img/galeri/m2_image31.jpeg",
         alt: "Rapat finalisasi teknis perlombaan Agustusan",
         caption: "Finalisasi Konsep & Pembagian Tugas Perlombaan 17an",
         tanggal: "2026-08-16",
