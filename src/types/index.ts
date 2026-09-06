@@ -12,14 +12,6 @@ export type Artikel = {
   lokasi?: string;
 };
 
-export type Komentar = {
-  id: string;
-  artikelSlug: string;
-  nama: string;
-  isi: string;
-  tanggal: string;
-};
-
 export type Anggota = {
   nama: string;
   nim: string;

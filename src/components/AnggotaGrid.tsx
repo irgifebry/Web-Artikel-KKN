@@ -95,7 +95,7 @@ export function AnggotaGrid({
               {dosenPembimbing.nama}
             </p>
             <p className="text-[13px] text-muted mt-0.5">
-              NIDN {dosenPembimbing.nip}
+              NIDN: {dosenPembimbing.nip}
             </p>
           </div>
         </section>

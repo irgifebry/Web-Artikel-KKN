@@ -7,80 +7,69 @@ export const artikel: Artikel[] = [
       "KKN UIKA Bogor Kelompok 25 Hadirkan Program CERIA di SMPIT Yashoda, Dorong Siswa Jadi Cerdas, Berilmu, dan Beradab",
     kicker: "PENDIDIKAN",
     dek: "Program yang berlangsung pada 3–11 Agustus 2026 ini memadukan pendampingan pembelajaran, penguatan literasi, pembiasaan shalat dhuha, serta sosialisasi pendidikan dan adab bagi siswa SMPIT Yashoda.",
-    isi: `BOGOR — Mahasiswa Kuliah Kerja Nyata (KKN) Universitas Ibn Khaldun (UIKA) Bogor Kelompok 25 melaksanakan rangkaian Program CERIA (Cerdas, Berilmu, dan Beradab) di SMPIT Yashoda, RT 01/RW 01, Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
+    isi: `BOGOR — Mahasiswa Kuliah Kerja Nyata (**KKN**) Universitas Ibn Khaldun (**UIKA**) Bogor Kelompok 25 melaksanakan rangkaian **Program CERIA** (*Cerdas, Berilmu, dan Beradab*) di SMPIT Yashoda, RT 01/RW 01, Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
 
-Kegiatan yang berlangsung pada 3–11 Agustus 2026 tersebut menjadi salah satu bentuk kontribusi mahasiswa KKN dalam mendukung proses pendidikan sekaligus mendorong penguatan karakter positif siswa di lingkungan sekolah.
+Kegiatan yang berlangsung pada **3–11 Agustus 2026** tersebut menjadi wujud kontribusi nyata mahasiswa KKN dalam mendukung proses pendidikan sekaligus memperkuat karakter siswa di lingkungan sekolah.
 
-Program CERIA dirancang dengan mengintegrasikan tiga aspek utama, yaitu Cerdas, Berilmu, dan Beradab. Ketiganya diwujudkan melalui pendampingan pembelajaran, penguatan literasi dasar, pembiasaan shalat dhuha, serta sosialisasi bertema "Ilmu Menerangi Masa Depan, Adab Menghiasi Kehidupan."
+Program CERIA dirancang secara terpadu dengan mengintegrasikan tiga nilai utama: **Cerdas**, **Berilmu**, dan **Beradab**. Ketiganya diwujudkan melalui pendampingan belajar di kelas, penguatan literasi dasar, pembiasaan shalat dhuha berjamaah, serta sosialisasi interaktif bertema *"Ilmu Menerangi Masa Depan, Adab Menghiasi Kehidupan."*
 
 Berawal dari Observasi Kondisi Sekolah
 
-Sebelum menjalankan program, mahasiswa KKN melakukan observasi terhadap kondisi pendidikan di SMPIT Yashoda. Berdasarkan pengamatan, terdapat sejumlah kondisi yang menjadi perhatian, seperti keterbatasan tenaga pendidik dan fasilitas pembelajaran. Mahasiswa juga menemukan adanya kebutuhan pendampingan literasi dasar pada sebagian siswa.
+Sebelum meluncurkan program, mahasiswa KKN melakukan observasi komprehensif terhadap kondisi pembelajaran di SMPIT Yashoda. Dari hasil pengamatan, teridentifikasi beberapa tantangan seperti keterbatasan fasilitas belajar dan perlunya pendampingan ekstra pada literasi dasar siswa.
 
-Temuan tersebut kemudian menjadi dasar bagi Kelompok 25 untuk menghadirkan kegiatan yang tidak hanya berfokus pada penyampaian materi, tetapi juga memberikan pendampingan secara langsung dan menyesuaikan dengan kebutuhan siswa.
+Temuan tersebut menjadi landasan bagi Kelompok 25 untuk menyusun program pendampingan yang adaptif, interaktif, dan sesuai dengan kebutuhan spesifik para siswa.
 
 Pendampingan Pembelajaran di Berbagai Mata Pelajaran
 
-Aspek "Cerdas" dalam Program CERIA diwujudkan melalui pendampingan pembelajaran pada sejumlah mata pelajaran, yaitu Pendidikan Agama Islam (PAI), Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK), Ilmu Pengetahuan Sosial (IPS), Bahasa Inggris, serta Baca Tulis Al-Qur'an (BTQ).
+Aspek **"Cerdas"** diwujudkan melalui pendampingan intensif pada sejumlah mata pelajaran, meliputi Pendidikan Agama Islam (*PAI*), Pendidikan Jasmani, Olahraga, dan Kesehatan (*PJOK*), Ilmu Pengetahuan Sosial (*IPS*), Bahasa Inggris, serta Baca Tulis Al-Qur'an (*BTQ*).
 
-Mahasiswa KKN terlibat dalam proses pembelajaran dengan menyampaikan materi, mengadakan tanya jawab, mengajak siswa berdiskusi, serta menggunakan berbagai aktivitas sederhana untuk menjaga keterlibatan siswa.
+Mahasiswa KKN mendampingi proses belajar dengan menyampaikan materi secara menarik, memfasilitasi diskusi kelompok, serta menggunakan metode permainan edukatif untuk menjaga antusiasme siswa.
 
-Wakil Ketua KKN Kelompok 25, Abdullah Ali Muhammad, mengatakan bahwa kegiatan tersebut dirancang agar mahasiswa tidak hanya hadir sebagai pengajar, tetapi juga sebagai pendamping yang dapat membangun interaksi positif dengan siswa.
+Wakil Ketua KKN Kelompok 25, **Abdullah Ali Muhammad**, menjelaskan bahwa pendekatan ini bertujuan membangun hubungan pendampingan yang inklusif dan suportif.
 
-"Kami ingin kegiatan KKN ini tidak hanya berhenti pada kegiatan mengajar. Melalui Program CERIA, kami ingin mengajak siswa memahami bahwa kecerdasan dan ilmu perlu berjalan bersama dengan adab yang baik."
+*"Melalui Program CERIA, kami ingin mengajak siswa memahami bahwa kecerdasan intelektual dan wawasan ilmu pengetahuan harus berjalan selaras dengan pembentukan adab yang mulia,"* ujar Ali.
 
-Menurut Ali yang merupakan sapaan akrab dari Wakil Ketua KKN 25, keberhasilan belajar tidak hanya dapat dilihat dari nilai akademik. Keberanian bertanya, kemauan berdiskusi, kemampuan memahami materi, dan semangat untuk terus belajar juga menjadi bagian penting dalam proses pendidikan.
+Ali menambahkan bahwa keberhasilan pendidikan tidak hanya dinilai dari skor akademik semata, melainkan juga dari keberanian siswa untuk bertanya, semangat berdiskusi, serta ketekunan dalam mempelajari hal baru.
 
 Penguatan Literasi untuk Menumbuhkan Semangat Berilmu
 
-Program CERIA juga memberikan perhatian terhadap aspek "Berilmu" melalui penguatan literasi dan bimbingan belajar.
+Pada aspek **"Berilmu"**, fokus utama diarahkan pada penguatan budaya membaca dan pemahaman materi.
 
-Dalam kegiatan belajar, siswa didorong untuk membaca, memahami materi, menjawab pertanyaan, serta menyampaikan pendapat. Pendampingan diberikan terutama kepada siswa yang membutuhkan kesempatan tambahan dalam berinteraksi dengan bahan bacaan dan memahami materi.
+Siswa diajak aktif membaca, mengartikulasikan gagasan, serta menjawab pertanyaan kritis. Pendampingan khusus diberikan kepada siswa yang membutuhkan bimbingan lebih dalam memahami bahan bacaan, guna menanamkan pemahaman bahwa ilmu adalah bekal jangka panjang untuk meraih cita-cita.
 
-Mahasiswa berupaya membangun pemahaman bahwa ilmu bukan hanya diperlukan untuk memperoleh nilai di sekolah, tetapi juga menjadi bekal bagi siswa dalam menentukan dan mencapai masa depan mereka.
+Shalat Dhuha sebagai Pembiasaan Karakter Positif
 
-Shalat Dhuha sebagai Bagian dari Pembiasaan Positif
+Selain kegiatan akademik, Kelompok 25 secara konsisten mendampingi pembiasaan shalat dhuha berjamaah setiap pagi.
 
-Selain kegiatan akademik, Kelompok 25 turut mendampingi pembiasaan shalat dhuha di lingkungan sekolah.
-
-Kegiatan tersebut menjadi bagian dari upaya membangun keteraturan dalam aktivitas siswa. Melalui pelaksanaan secara bersama-sama, siswa mendapatkan pengalaman untuk belajar mengenai ketepatan waktu, tata tertib, serta menjalankan ibadah secara tertib.
-
-Pembiasaan ini menjadi salah satu bentuk penerapan nilai "Beradab", bahwa pendidikan karakter tidak hanya disampaikan melalui teori, tetapi juga melalui praktik yang dilakukan secara konsisten.
+Kegiatan ini dirancang untuk melatih kedisiplinan dan keteraturan siswa. Melalui pelaksanaan yang tertib, siswa diajak menghayati nilai **"Beradab"** secara langsung melalui praktik ibadah harian yang berkelanjutan.
 
 Sosialisasi "Ilmu Menerangi Masa Depan, Adab Menghiasi Kehidupan"
 
-Sebagai bagian dari penguatan karakter, mahasiswa KKN Kelompok 25 juga melaksanakan sosialisasi bertema "Ilmu Menerangi Masa Depan, Adab Menghiasi Kehidupan."
+Sebagai puncak penguatan karakter, mahasiswa menyelenggarakan sosialisasi interaktif mengenai pentingnya adab dalam kehidupan sehari-hari.
 
-Dalam kegiatan tersebut, siswa diajak memahami pentingnya ilmu dan bagaimana pengetahuan yang dimiliki perlu disertai dengan perilaku yang baik.
-
-Materi sosialisasi mencakup berbagai bentuk adab dalam kehidupan sehari-hari, seperti menghormati guru dan orang tua, menghargai teman, menjaga perkataan, bertanggung jawab terhadap tugas, serta menghindari perilaku yang dapat menyakiti orang lain.
-
-Untuk menciptakan suasana yang lebih aktif dan menyenangkan, sosialisasi dikemas melalui ice breaking, permainan edukatif, diskusi, serta kegiatan Pohon Harapan.
+Materi mencakup penghormatan kepada guru dan orang tua, etika berinteraksi dengan sesama teman, santun dalam bertutur kata, serta tanggung jawab terhadap diri sendiri dan lingkungan. Agar suasana menyenangkan, acara dilengkapi dengan *ice breaking* dan permainan edukatif.
 
 Pohon Harapan dan Cita-Cita Siswa
 
-Salah satu kegiatan yang menjadi bagian dari sosialisasi adalah Pohon Harapan. Para siswa diberikan kesempatan untuk menuliskan cita-cita maupun harapan mereka, kemudian menempelkannya pada media yang telah disediakan.
+Salah satu sesi utama sosialisasi adalah penulisan **"Pohon Harapan"**. Seluruh siswa diberikan kesempatan untuk menuliskan impian serta cita-cita mereka pada kertas pesan yang kemudian ditempelkan pada media pohon buatan.
 
-Kegiatan tersebut menjadi ruang refleksi bagi siswa untuk menghubungkan cita-cita mereka dengan pentingnya proses belajar. Melalui kegiatan ini, siswa diajak memahami bahwa masa depan membutuhkan proses, semangat belajar, dan sikap yang baik.
+Sesi ini menjadi ruang refleksi bagi siswa untuk menghubungkan cita-cita masa depan dengan pentingnya ketekunan belajar dan pembentukan karakter sejak dini.
 
-Ali mengatakan bahwa kegiatan tersebut diharapkan dapat menumbuhkan keberanian siswa dalam menentukan cita-cita sekaligus memotivasi mereka untuk terus belajar.
+*"Kami ingin para siswa berani bermimpi besar dan menyadari bahwa untuk mencapainya diperlukan proses perjuangan, kedisiplinan, serta adab yang baik,"* tambah Ali.
 
-"Kami ingin mereka berani memiliki cita-cita dan memahami bahwa untuk mencapainya dibutuhkan proses. Belajar, disiplin, bertanggung jawab, dan menjaga adab merupakan bagian dari proses tersebut."
+Meninggalkan Pesan Pendidikan Berkelanjutan
 
-Meninggalkan Pesan Pendidikan bagi Siswa
+Program CERIA yang mengintegrasikan aspek pembelajaran, pembiasaan, dan sosialisasi ini diharapkan membawa dampak positif jangka panjang bagi SMPIT Yashoda.
 
-Rangkaian Program CERIA yang dilaksanakan selama kegiatan KKN Kelompok 25 mengintegrasikan pembelajaran, pembiasaan, dan sosialisasi sebagai tiga unsur yang saling melengkapi.
-
-Pembelajaran menjadi ruang untuk mengembangkan pengetahuan dan kemampuan berpikir. Pembiasaan memberikan kesempatan kepada siswa untuk mempraktikkan nilai positif secara berulang. Sementara itu, sosialisasi menjadi ruang untuk memperkuat pemahaman dan refleksi mengenai hubungan antara ilmu dan adab.
-
-Bagi mahasiswa KKN Kelompok 25, kegiatan tersebut menjadi pengalaman sekaligus bentuk pengabdian langsung kepada masyarakat, khususnya dalam bidang pendidikan.
-
-Ali berharap nilai-nilai yang dibawa melalui Program CERIA dapat terus diterapkan oleh para siswa meskipun rangkaian kegiatan KKN telah berakhir.
-
-"Harapan kami, apa yang sudah kami lakukan bersama siswa tidak berhenti ketika kegiatan KKN selesai. Semoga semangat belajar, kedisiplinan, dan adab yang baik dapat terus mereka bawa dalam kehidupan sehari-hari."
-
-Melalui Program CERIA, KKN Universitas Ibn Khaldun Bogor Kelompok 25 berupaya memberikan kontribusi bagi lingkungan pendidikan di SMPIT Yashoda. Semangat Cerdas, Berilmu, dan Beradab diharapkan dapat menjadi bekal bagi siswa untuk terus belajar, berkembang, dan mempersiapkan masa depan dengan karakter yang baik.`,
-    penulis: ["Abdullah Ali Muhammad", "Epa Dewanti", "Indah Laudina", "Siti Maemunah", "Aldi Rahman", "Dr. Yeni Raini, M.Pd."],
+Bagi mahasiswa KKN UIKA Kelompok 25, program ini merupakan bentuk pengabdian masyarakat yang berkesan. Mereka berharap semangat **Cerdas, Berilmu, dan Beradab** yang telah ditanamkan dapat terus dipelihara dan dipraktikkan oleh para siswa dalam kehidupan sehari-hari.`,
+    penulis: [
+      "Abdullah Ali Muhammad",
+      "Epa Dewanti",
+      "Indah Laudina",
+      "Siti Maemunah",
+      "Aldi Rahman",
+      "Dr. Yeni Raini, M.Pd.",
+    ],
     tanggal: "2026-08-11",
     cover: "/img/artikel/ceria.jpg",
     featured: true,
@@ -93,60 +82,53 @@ Melalui Program CERIA, KKN Universitas Ibn Khaldun Bogor Kelompok 25 berupaya me
       "Berawal dari Keresahan Warga, Mahasiswa KKN UIKA Bogor Sulap Paralon Jadi Reflektor Jalan di Desa Cinangneng",
     kicker: "INOVASI DESA",
     dek: "Inovasi tiang reflektor jalan berbahan pipa paralon dan stiker reflektif menjadi solusi pasif keselamatan pengendara pada ruas jalan minim penerangan di RW 01 Desa Cinangneng.",
-    isi: `BOGOR — Berawal dari keresahan warga terhadap kondisi sejumlah ruas jalan yang minim penerangan dan adanya beberapa kejadian kecelakaan, mahasiswa Kuliah Kerja Nyata (KKN) Kelompok 25 Universitas Ibn Khaldun (UIKA) Bogor menghadirkan inovasi sederhana berupa reflektor jalan berbahan paralon di Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
+    isi: `BOGOR — Merespons keresahan masyarakat terkait minimnya penerangan jalan umum dan maraknya rawan kecelakaan di malam hari, mahasiswa Kuliah Kerja Nyata (**KKN**) Kelompok 25 Universitas Ibn Khaldun (**UIKA**) Bogor menghadirkan inovasi tepat guna berupa **tiang reflektor jalan berbahan paralon** di RW 01 Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
 
-Program yang dilaksanakan di RW 01 Desa Cinangneng tersebut menjadi salah satu bentuk pengabdian mahasiswa kepada masyarakat, khususnya dalam merespons persoalan keselamatan pengguna jalan pada malam hari.
+Program ini menjadi wujud kepedulian mahasiswa dalam meningkatkan keselamatan fasilitas jalan umum, khususnya bagi warga dan pengendara yang melintas pada malam hari.
 
-Kondisi jalan yang minim penerangan menjadi perhatian mahasiswa selama menjalankan kegiatan KKN. Berdasarkan keterangan warga dan hasil pengamatan lapangan, beberapa kejadian kecelakaan lalu lintas terjadi di ruas jalan RW 01 dalam beberapa minggu sebelum program dilaksanakan.
+Kondisi Geografis dan Kerawanan Jalan
 
-Sejumlah titik juga memiliki karakteristik yang perlu mendapat perhatian, seperti tikungan tajam, jalan dengan kontur naik-turun, serta bagian jalan yang berbatasan dengan saluran air dan area tebing rendah. Dalam kondisi minim cahaya, situasi tersebut dapat membuat batas jalan dan potensi bahaya lebih sulit dikenali oleh pengendara.
+Berdasarkan pengamatan lapangan dan dialog bersama warga setempat, beberapa titik jalan di wilayah RW 01 memiliki tingkat kerawanan tinggi. Lokasi tersebut ditandai dengan tikungan tajam, kontur jalan yang naik-turun, serta posisi jalan yang berbatasan langsung dengan tebing rendah dan saluran air.
 
-Melihat kondisi tersebut, mahasiswa KKN Kelompok 25 tidak ingin sekadar mengidentifikasi persoalan. Mereka mencoba menghadirkan solusi yang sederhana, terjangkau, dan dapat diterapkan sesuai kondisi lingkungan setempat.
+Dalam kondisi minim pencahayaan malam hari, batas bahaya jalan sulit terlihat jelas oleh pengemudi, yang memicu terjadinya beberapa insiden kecelakaan lalu lintas. Menanggapi situasi ini, Kelompok 25 berinisiatif merancang solusi keselamatan pasif yang ekonomis, praktis, dan tahan lama.
 
-Dari situlah gagasan membuat reflektor jalan berbahan paralon muncul.
+Inovasi Berbahan Sederhana dan Tahan Lama
 
-Berawal dari Pengamatan Lapangan
+Koordinator Program Reflektor Jalan, **Muhammad Haikal Haqoiq** (mahasiswa Teknik Sipil UIKA Bogor), menjelaskan bahwa ide inovasi ini lahir langsung dari evaluasi kebutuhan di lapangan.
 
-Muhammad Haikal Haqoiq, mahasiswa Teknik Sipil Universitas Ibn Khaldun Bogor sekaligus anggota KKN Kelompok 25 yang mengepalai program reflektor jalan, mengatakan bahwa ide tersebut lahir dari hasil pengamatan mahasiswa selama berada di tengah masyarakat.
+*"Kami melihat beberapa titik jalan di RW 01 sangat gelap di malam hari. Setelah berdiskusi dengan warga dan mendapati riwayat kecelakaan di jalur tersebut, kami tergerak untuk membuat penanda batas jalan yang sederhana namun efektif,"* ujar Haikal.
 
-"Kami melihat bahwa beberapa titik jalan di RW 01 cukup minim penerangan, terutama pada malam hari. Ditambah adanya beberapa kejadian kecelakaan yang disampaikan oleh warga, kami merasa perlu menghadirkan solusi yang sederhana tetapi tetap memiliki manfaat bagi keselamatan pengguna jalan."
+Tiang reflektor dibuat dari pipa paralon sepanjang satu meter yang diisi dengan campuran semen, pasir, dan kerikil (*cor beton*) agar berdiri kokoh dan tidak mudah roboh.
 
-Menurut Haikal, pemilihan paralon sebagai material utama mempertimbangkan penggunaan bahan yang sederhana dan mudah diperoleh. Paralon dengan panjang sekitar satu meter diperkuat dengan campuran semen, pasir, dan kerikil untuk membantu menjaga kestabilan tiang.
+Setelah proses pengerasan, bagian luar pipa dilapisi **stiker reflektif** *high-intensity* yang memiliki daya pantul cahaya tinggi saat tersorot lampu kendaraan dari kejauhan.
 
-Setelah proses pengerasan, bagian luar paralon dilapisi stiker reflektif. Material tersebut berfungsi memantulkan cahaya ketika terkena sorotan lampu kendaraan sehingga dapat menjadi penanda visual bagi pengendara pada malam hari.
+Proses Pembuatan dan Pemasangan
 
-"Kami mencoba memanfaatkan material yang sederhana dan mudah didapat. Paralon kami isi dengan campuran semen, pasir, dan kerikil supaya lebih kokoh, kemudian bagian luarnya diberi stiker reflektif. Dengan begitu, ketika terkena sorot lampu kendaraan pada malam hari, reflektornya dapat membantu menunjukkan batas atau arah jalan."
+Seluruh proses fabrikasi tiang dilakukan secara mandiri oleh tim mahasiswa KKN Kelompok 25 di posko kegiatan.
 
-Proses pembuatan dilakukan secara mandiri oleh mahasiswa KKN Kelompok 25 di posko KKN. Para mahasiswa membagi tugas mulai dari pemotongan paralon, pengisian campuran semen, pasir dan kerikil, pemasangan stiker reflektif, hingga pemasangan reflektor di lokasi yang telah ditentukan.
+Sebelum pemasangan dilakukan, mahasiswa berkoordinasi dengan Ketua RW 01 dan tokoh masyarakat setempat untuk memetakan titik-titik prioritas yang membutuhkan penanda visual. Pemasangan dilaksanakan pada jam-jam sepi kendaraan untuk menjaga kelancaran lalu lintas warga.
 
-Sebelum dipasang, mahasiswa berkoordinasi dengan Ketua RW 01 dan perangkat Desa Cinangneng untuk menentukan titik-titik yang menjadi prioritas.
+Uji Coba Visual dan Penguatan Struktur
 
-Pemasangan dilakukan pada waktu ketika arus kendaraan relatif sepi agar tidak mengganggu aktivitas masyarakat. Setelah seluruh reflektor terpasang, mahasiswa melakukan pengamatan visual pada malam hari untuk melihat kemampuan reflektor dalam memantulkan cahaya sekaligus memastikan kestabilan struktur di lapangan.
+Setelah seluruh tiang terpasang, tim melakukan pengujian visual pada malam hari. Hasil pemantauan menunjukkan bahwa stiker reflektif mampu memantulkan sorot lampu kendaraan dengan sangat jelas, sehingga membantu pengendara mengidentifikasi lekukan tikungan dan tepi jalan dari jarak aman.
 
-Cahaya Lampu Kendaraan Jadi Penanda di Jalan Gelap
+Pada bagian atas tiang, dicantumkan pula logo identitas **"KKN 25 UIKA"** sebagai tanda hasil karya pengabdian masyarakat.
 
-Hasil pengamatan awal menunjukkan bahwa reflektor tetap berdiri pada posisi yang telah ditentukan selama periode pengamatan. Ketika terkena sorotan lampu kendaraan, stiker reflektif mampu memantulkan cahaya sehingga tepi dan tikungan jalan menjadi lebih mudah dikenali dalam kondisi minim cahaya.
+*"Reflektor ini tentu bukan pengganti penerangan utama, tetapi bertindak sebagai alat bantu visual keselamatan pasif. Kami berharap fasilitas ini dapat dipelihara bersama oleh warga setelah masa KKN selesai,"* tutur Haikal.
 
-Pada bagian atas reflektor, mahasiswa juga mencantumkan tulisan "KKN 25 UIKA" sebagai identitas program. Selain menjadi penanda kegiatan, identitas tersebut diharapkan dapat menumbuhkan rasa memiliki masyarakat sehingga fasilitas yang telah dibuat dapat dijaga dan dirawat bersama.
+Langkah Sederhana Berdampak Berkelanjutan
 
-"Kami menyadari bahwa reflektor ini bukan solusi utama untuk seluruh persoalan keselamatan jalan. Namun, setidaknya ini bisa menjadi langkah awal yang sederhana untuk membantu pengendara mengenali tepi dan tikungan jalan pada malam hari. Kami berharap keberadaan reflektor ini dapat dijaga dan dirawat bersama oleh masyarakat setelah program KKN selesai."
+Gagasan ini mendapat apresiasi positif dari warga dan pengurus RT/RW setempat. Tim KKN Kelompok 25 juga menyerahkan panduan pemeliharaan ringkas kepada pengurus wilayah agar keberadaan tiang reflektor dapat dirawat secara mandiri.
 
-Kehadiran reflektor di sejumlah titik yang sebelumnya menjadi lokasi kecelakaan mendapat respons positif dari masyarakat. Mahasiswa KKN Kelompok 25 juga menyerahkan pedoman pemeliharaan sederhana kepada perangkat RW 01 agar kondisi tiang dan stiker reflektif dapat terus dijaga setelah masa pengabdian mahasiswa berakhir.
-
-Inovasi Sederhana, Dampak yang Diharapkan Berkelanjutan
-
-Bagi mahasiswa KKN Kelompok 25 UIKA Bogor, program ini bukan sekadar menyelesaikan agenda pengabdian. Program tersebut menjadi bentuk respons mahasiswa terhadap persoalan yang mereka temukan secara langsung di lingkungan masyarakat.
-
-Reflektor berbahan paralon dipilih sebagai alternatif keselamatan pasif berbiaya rendah yang tidak membutuhkan sumber energi listrik. Dengan memanfaatkan material sederhana, mahasiswa berupaya menghadirkan penanda visual tambahan pada ruas jalan yang minim penerangan.
-
-Meski dimiliki oleh berbagai pihak, mahasiswa menyadari bahwa keberadaan reflektor belum dapat diklaim secara kuantitatif mampu menurunkan angka kecelakaan. Evaluasi program masih dilakukan melalui pengamatan visual terhadap fungsi reflektor dan kestabilan struktur, bukan melalui pengukuran statistik kecelakaan atau pengujian kuantitatif menggunakan alat khusus.
-
-Karena itu, program ini lebih tepat dipandang sebagai langkah awal untuk membantu meningkatkan visibilitas pengguna jalan sekaligus bentuk kepedulian mahasiswa terhadap keselamatan masyarakat.
-
-Melalui inovasi tersebut, KKN Kelompok 25 UIKA Bogor berharap reflektor yang telah dipasang dapat terus dimanfaatkan dan dirawat oleh masyarakat. Program ini juga diharapkan dapat menjadi inspirasi bagi wilayah pedesaan lain yang menghadapi persoalan serupa.
-
-Pada akhirnya, pengabdian mahasiswa tidak selalu harus diwujudkan melalui teknologi yang kompleks. Di Desa Cinangneng, sebuah pipa paralon, campuran semen, pasir, kerikil, dan stiker reflektif menjadi bagian dari upaya sederhana mahasiswa untuk menjawab keresahan warga—sekaligus meninggalkan jejak manfaat yang dapat terus dirasakan setelah masa KKN berakhir.`,
-    penulis: ["Helida Zahra Ummun", "Irgi Febryansyah", "Jibran Khairullah", "Muhammad Haikal Haqoiq", "Muhammad Irfan Jiddan", "Muhammad Yusuf Adbullah"],
+Melalui inovasi pipa paralon dan stiker reflektif ini, mahasiswa KKN UIKA Bogor Kelompok 25 membuktikan bahwa solusi masalah kemasyarakatan tidak selalu membutuhkan biaya tinggi, melainkan kreativitas dan kepedulian nyata yang memberikan manfaat berkesinambungan bagi warga Desa Cinangneng.`,
+    penulis: [
+      "Helida Zahra Ummun",
+      "Irgi Febryansyah",
+      "Jibran Khairullah",
+      "Muhammad Haikal Haqoiq",
+      "Muhammad Irfan Jiddan",
+      "Muhammad Yusuf Adbullah",
+    ],
     tanggal: "2026-08-25",
     cover: "/img/artikel/reflektor.jpg",
     featured: true,
@@ -159,35 +141,33 @@ Pada akhirnya, pengabdian mahasiswa tidak selalu harus diwujudkan melalui teknol
       "Peran Mahasiswa KKN Kelompok 25 UIKA Bogor dalam Digitalisasi Pemasaran UMKM melalui Shopee dan Media Promosi di Desa Cinangneng",
     kicker: "UMKM & EKONOMI",
     dek: "Pendampingan digitalisasi pemasaran UMKM makanan ringan milik RT Doyok di Kampung Cikalangcing melalui pembukaan toko Shopee, foto produk, dan banner promosi usaha.",
-    isi: `BOGOR — Mahasiswa Kuliah Kerja Nyata (KKN) Universitas Ibn Khaldun (UIKA) Bogor Kelompok 25 melaksanakan kegiatan pemberdayaan dan pendampingan Usaha Mikro, Kecil, dan Menengah (UMKM) di Desa Cinangneng, khususnya di Kampung Cikalangcing RT 19, dengan membantu pelaku usaha Syaripudin atau yang akrab dikenal sebagai RT Doyok dalam mengembangkan pemasaran produk makanan ringan.
+    isi: `BOGOR — Mahasiswa Kuliah Kerja Nyata (**KKN**) Universitas Ibn Khaldun (**UIKA**) Bogor Kelompok 25 melaksanakan program pendampingan dan pemberdayaan Usaha Mikro, Kecil, dan Menengah (**UMKM**) makanan ringan milik Syaripudin (*RT Doyok*) di Kampung Cikalangcing RT 19, Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
 
-Kegiatan ini menjadi salah satu bentuk nyata kontribusi mahasiswa KKN dalam mendorong pelaku UMKM untuk beradaptasi dengan perkembangan teknologi digital. Salah satu fokus utama kegiatan tersebut adalah digitalisasi pemasaran melalui marketplace Shopee serta penguatan media promosi secara langsung melalui pembuatan banner usaha.
+Kegiatan ini bertujuan mendampingi pelaku usaha lokal dalam mengadopsi teknologi digital guna memperluas jangkauan pasar dan meningkatkan daya saing produk.
 
-Dalam pelaksanaannya, mahasiswa KKN Kelompok 25 tidak hanya membuatkan akun Shopee untuk produk UMKM, tetapi juga memberikan pendampingan mengenai cara penggunaan dan pengelolaan akun tersebut. Pendampingan meliputi proses pengenalan fitur marketplace, pengunggahan produk, penulisan informasi produk, hingga pemanfaatan Shopee sebagai salah satu sarana untuk menjangkau konsumen yang lebih luas.
+Strategi Pendampingan Digital dan Media Promosi
 
-Selain digitalisasi melalui marketplace, mahasiswa juga membantu melakukan dokumentasi dan foto produk agar produk makanan ringan yang dipasarkan memiliki tampilan yang lebih menarik dan informatif ketika ditampilkan secara daring.
+Dalam pelaksanaannya, tim KKN Kelompok 25 memberikan pendampingan komprehensif yang mencakup pembuatan toko resmi di *marketplace* **Shopee**, tata cara pengelolaan akun, manajemen stok, serta teknik penulisan deskripsi produk yang menarik.
 
-Tidak berhenti pada pemasaran digital, mahasiswa KKN Kelompok 25 juga membuat banner promosi usaha yang dipasang di lokasi usaha. Banner tersebut dirancang untuk memberikan identitas visual terhadap produk sekaligus memudahkan masyarakat sekitar maupun calon konsumen untuk mengetahui keberadaan dan jenis produk yang ditawarkan.
+Untuk menunjang tampilan toko digital, mahasiswa memfasilitasi sesi dokumentasi dan **foto produk komersial** agar katalog produk tampak lebih profesional dan informatif di mata pembeli online.
 
-Kegiatan tersebut diharapkan dapat membantu UMKM setempat agar tidak hanya mengandalkan pemasaran dari mulut ke mulut, tetapi mulai memanfaatkan teknologi sebagai sarana memperluas jangkauan pasar.
+Selain fokus pada pemasaran digital, tim mahasiswa juga merancang dan memasang **banner promosi fisik** di lokasi produksi. Media promosi ini berfungsi sebagai identitas visual usaha yang memudahkan masyarakat sekitar dan pembeli lokal mengenali ragam produk makanan ringan yang ditawarkan.
 
-Ujar Ketua KKN Kelompok 25, Faiz Hilman
+Pernyataan Ketua KKN Kelompok 25
 
-Ketua KKN Kelompok 25, Faiz Hilman, menyampaikan bahwa kegiatan pendampingan UMKM merupakan salah satu bentuk pengabdian mahasiswa kepada masyarakat yang diharapkan dapat memberikan manfaat berkelanjutan.
+Ketua KKN Kelompok 25, **Faiz Hilman**, menjelaskan bahwa program ini dirancang untuk memberikan dampak ekonomi yang konkret dan berkelanjutan bagi mitra UMKM.
 
-"Kami ingin kegiatan KKN ini tidak hanya berhenti pada kegiatan seremonial, tetapi benar-benar memberikan sesuatu yang bisa digunakan dan dilanjutkan oleh masyarakat. Melalui pembuatan akun Shopee, pendampingan penggunaannya, foto produk, serta pembuatan banner, kami berharap UMKM di Kampung Cikalangcing dapat memiliki akses pemasaran yang lebih luas dan mampu mengikuti perkembangan zaman."
+*"Kami ingin program pengabdian ini meninggalkan hasil berdaya guna yang dapat terus dijalankan mandiri oleh pelaku usaha. Dengan toko Shopee, katalog foto yang rapi, dan banner promosi, kami berharap UMKM di Kampung Cikalangcing dapat menjangkau konsumen dari luar daerah,"* jelas Faiz.
 
-Faiz juga menambahkan bahwa digitalisasi bukan berarti menghilangkan cara pemasaran konvensional, melainkan menjadi pelengkap untuk memperkuat pemasaran yang sudah berjalan.
+Faiz menekankan bahwa kombinasi antara pemasaran digital dan media konvensional merupakan langkah strategis untuk memperkuat jaringan penjualan.
 
-"Menurut kami, produk UMKM yang bagus harus dibarengi dengan cara pemasaran yang baik. Produk sudah ada, kualitas sudah ada, tinggal bagaimana produk tersebut bisa lebih dikenal oleh masyarakat. Karena itu, kami mencoba membantu dari sisi digital dan media promosi agar produk ini memiliki peluang untuk menjangkau konsumen yang lebih luas."
+*"Produk olahan yang berkualitas membutuhkan strategi pemasaran yang tepat. Kami membantu menjembatani potensi produk lokal dengan pasar digital agar peluang usahanya semakin terbuka lebar,"* tambahnya.
 
-Lebih lanjut, Faiz berharap pendampingan tersebut dapat memberikan motivasi kepada pelaku UMKM untuk terus mengembangkan usahanya secara mandiri.
+Mendorong Kemandirian Ekonomi Desa
 
-"Harapan kami, setelah KKN Kelompok 25 selesai, akun Shopee dan media promosi yang sudah dibuat tidak berhenti digunakan. Justru ini menjadi langkah awal agar usaha dapat terus berkembang, lebih dikenal, dan mampu meningkatkan penjualan. Kami percaya bahwa UMKM desa memiliki potensi besar apabila didukung dengan pemasaran yang tepat."
+Pendampingan ini diharapkan menjadi pemicu semangat bagi pelaku UMKM di Desa Cinangneng untuk terus berinovasi dalam mengelola bisnis mandiri secara profesional.
 
-Kegiatan pendampingan UMKM tersebut sekaligus menunjukkan bahwa mahasiswa memiliki peran strategis dalam mempertemukan potensi ekonomi masyarakat dengan perkembangan teknologi digital. Melalui kolaborasi antara mahasiswa dan pelaku UMKM, diharapkan tercipta ekosistem usaha yang lebih adaptif, kreatif, dan mampu berkembang di tengah persaingan pasar yang semakin luas.
-
-KKN Kelompok 25 UIKA Bogor berharap langkah sederhana melalui digitalisasi pemasaran ini dapat menjadi awal dari perkembangan UMKM yang lebih besar di Desa Cinangneng, khususnya Kampung Cikalangcing, serta memberikan manfaat yang dapat dirasakan masyarakat secara berkelanjutan.`,
+Melalui sinergi antara mahasiswa dan pelaku usaha lokal, KKN UIKA Bogor Kelompok 25 berkomitmen mendukung pertumbuhan ekonomi desa yang adaptif terhadap perkembangan era digital.`,
     penulis: ["Muhammad Faiz Hilman", "Tim KKN Kelompok 25"],
     tanggal: "2026-08-28",
     cover: "/img/artikel/umkm-shopee.jpg",

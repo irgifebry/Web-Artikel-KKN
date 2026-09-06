@@ -4,7 +4,6 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { artikel, artikelBySlug } from "@/data/artikel";
 import { formatTanggal } from "@/lib/format";
-import { Komentar } from "@/components/Komentar";
 
 export function generateStaticParams() {
   return artikel.map((a) => ({ slug: a.slug }));
@@ -28,6 +27,24 @@ export function generateMetadata({
   };
 }
 
+function renderFormattedText(text: string) {
+  // Simple parser for **bold** and *italic*
+  const parts = text.split(/(\*\*.*?\*\*|\*.*?\*)/g);
+  return parts.map((part, index) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return (
+        <strong key={index} className="font-bold text-ink">
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    if (part.startsWith("*") && part.endsWith("*")) {
+      return <em key={index}>{part.slice(1, -1)}</em>;
+    }
+    return part;
+  });
+}
+
 export default function DetailArtikel({
   params,
 }: {
@@ -36,9 +53,7 @@ export default function DetailArtikel({
   const a = artikelBySlug(params.slug);
   if (!a) notFound();
 
-  const paragraphs = a.isi.split("\n").filter(Boolean);
-  const first = paragraphs[0] ?? "";
-  const rest = paragraphs.slice(1).join("\n\n");
+  const paragraphs = a.isi.split("\n\n").filter(Boolean);
 
   return (
     <article className="container py-10 max-w-3xl">
@@ -83,10 +98,31 @@ export default function DetailArtikel({
       </figure>
 
       <div className="prose-article mt-8 font-serif text-[18px] leading-relaxed">
-        <p className="dropcap">{first}</p>
-        {rest.split("\n\n").map((p, i) => (
-          <p key={i}>{p}</p>
-        ))}
+        {paragraphs.map((p, i) => {
+          // If paragraph is a subheading (short line, no period at end, or specific title)
+          const isHeading =
+            p.length < 80 &&
+            !p.endsWith(".") &&
+            !p.startsWith("BOGOR") &&
+            !p.includes('"');
+
+          if (isHeading) {
+            return (
+              <h2
+                key={i}
+                className="mt-8 mb-3 font-sans text-xl font-bold text-ink"
+              >
+                {p}
+              </h2>
+            );
+          }
+
+          return (
+            <p key={i} className={i === 0 ? "dropcap" : ""}>
+              {renderFormattedText(p)}
+            </p>
+          );
+        })}
       </div>
 
       {a.tag.length ? (
@@ -101,9 +137,6 @@ export default function DetailArtikel({
           ))}
         </div>
       ) : null}
-
-      <hr className="my-10 border-rule" />
-      <Komentar slug={a.slug} />
     </article>
   );
 }
