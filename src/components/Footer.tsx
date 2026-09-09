@@ -1,4 +1,5 @@
 import { profilKelompok } from "@/data/kelompok";
+import { JejakDiDesaLogo } from "@/components/JejakDiDesaLogo";
 
 export function Footer() {
   return (
@@ -6,8 +7,8 @@ export function Footer() {
       <div className="container py-10">
         <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-8 text-center sm:text-left">
           <div>
-            <div className="font-serif text-2xl font-black">
-              KKN 25 Cinangneng
+            <div className="flex items-center justify-center sm:justify-start">
+              <JejakDiDesaLogo className="h-10 sm:h-12 w-auto" />
             </div>
             <p className="mt-2 text-sm text-muted">
               {profilKelompok.universitas}
@@ -42,9 +43,21 @@ export function Footer() {
             </ul>
           </div>
         </div>
-        <div className="mt-8 flex items-center justify-center border-t border-rule pt-4 text-[11px] uppercase tracking-wider text-muted text-center">
+        <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-3 border-t border-rule pt-4 text-[11px] text-muted text-center sm:text-left">
+          <div className="uppercase tracking-wider">
+            © 2026 JejakDiDesa &middot; KKN 25 Cinangneng UIKA
+          </div>
           <div>
-            ©2026 JejakDiDesa
+            <span>Dibuat oleh </span>
+            <a
+              href="https://github.com/irgifebry"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-ink hover:text-accent underline underline-offset-2 decoration-rule hover:decoration-accent transition-colors"
+            >
+              Irgi Febryansyah
+            </a>
+            <span className="text-muted/60"> (Teknik Informatika)</span>
           </div>
         </div>
       </div>

@@ -215,7 +215,7 @@ export const galeriMingguan: GaleriMinggu[] = [
       },
       {
         src: "/img/galeri/m3_image14.jpeg",
-        alt: "Bimbingan baca Al-Qur'an santri",
+        alt: "Bimbingan baca Al-Qur'an anak-anak TPQ",
         caption: "Pendampingan Tajwid & Kelancaran Membaca Al-Qur'an",
         tanggal: "2026-08-20",
       },
@@ -283,7 +283,7 @@ export const galeriMingguan: GaleriMinggu[] = [
       {
         src: "/img/galeri/m4_image18.jpeg",
         alt: "Penutupan resmi kegiatan mengajar pengajian",
-        caption: "Penutupan Kegiatan Mengajar Pengajian & Perpisahan Santri",
+        caption: "Penutupan Kegiatan Mengajar Pengajian & Perpisahan Anak-Anak TPQ",
         tanggal: "2026-08-27",
       },
       {

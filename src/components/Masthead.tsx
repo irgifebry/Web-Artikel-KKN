@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
+import { JejakDiDesaLogo } from "@/components/JejakDiDesaLogo";
 
 const nav = [
   { href: "/", label: "Beranda" },
@@ -35,15 +36,16 @@ export function Masthead() {
         <div className="flex items-center justify-between border-b border-rule py-2 text-[11px] uppercase tracking-wider text-muted">
           <time dateTime={new Date().toISOString().slice(0, 10)}>{today}</time>
         </div>
-        <div className="py-4 text-center">
+        <div className="py-3 text-center">
           <Link
             href="/"
-            className="font-serif text-2xl sm:text-3xl font-black tracking-tight text-ink hover:text-ink"
+            className="group inline-flex flex-col items-center hover:opacity-90 transition-opacity"
+            aria-label="Jejak Di Desa"
           >
-            KKN 25 Cinangneng
+            <JejakDiDesaLogo className="h-16 sm:h-20 w-auto" />
           </Link>
-          <div className="mt-1 text-[11px] uppercase tracking-[0.22em] text-muted">
-            Universitas Ibn Khaldun Bogor
+          <div className="mt-1 text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-muted font-sans">
+            KKN 25 Cinangneng &middot; Universitas Ibn Khaldun Bogor
           </div>
         </div>
         <nav

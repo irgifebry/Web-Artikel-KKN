@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   },
   description:
     "Laporan dan kegiatan hasil Kuliah Kerja Nyata Kelompok 25 Universitas Ibn Khaldun di Desa Cinangneng, Kabupaten Bogor, 2025.",
+  authors: [{ name: "Irgi Febryansyah", url: "https://github.com/irgifebry" }],
+  creator: "Irgi Febryansyah",
+  publisher: "KKN 25 UIKA Bogor",
   metadataBase: new URL("https://kkn25-cinangneng.example.com"),
   openGraph: {
     title: "KKN 25 Desa Cinangneng — Universitas Ibn Khaldun",

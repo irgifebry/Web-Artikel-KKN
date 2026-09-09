@@ -6,8 +6,12 @@
   --ink: #121212;
   --paper: #ffffff;
   --rule: #e0e0e0;
-  --accent: #d61f1f;
+  --accent: #764A35;
   --muted: #666666;
+  --danger: #dc2626;
+  --warning: #d97706;
+  --success: #16a34a;
+  --info: #2563eb;
   --font-serif: var(--font-serif), "Source Serif 4", Georgia, serif;
   --font-sans: var(--font-sans), "Source Sans 3", system-ui, sans-serif;
 }

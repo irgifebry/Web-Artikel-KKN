@@ -15,6 +15,10 @@ const config: Config = {
         rule: "var(--rule)",
         accent: "var(--accent)",
         muted: "var(--muted)",
+        danger: "var(--danger)",
+        warning: "var(--warning)",
+        success: "var(--success)",
+        info: "var(--info)",
       },
       keyframes: {
         fadeIn: {
