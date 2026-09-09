@@ -181,6 +181,55 @@ Melalui sinergi antara mahasiswa dan pelaku usaha lokal, KKN UIKA Bogor Kelompok
     tag: ["umkm", "digitalisasi", "shopee", "ekonomi"],
     lokasi: "Kampung Cikalangcing RT 19, Desa Cinangneng",
   },
+  {
+    slug: "literasi-quran-tpq-sirojul-aulad",
+    judul:
+      "Penguatan Kemampuan Literasi Al-Qur’an Anak melalui Program Baca Tulis Al-Qur’an di TPQ Sirojul Aulad Desa Cinangneng",
+    kicker: "KEAGAMAAN",
+    dek: "Program Baca Tulis Al-Qur'an (BTQ) yang diinisiasi mahasiswa KKN UIKA Kelompok 25 menghadirkan pendampingan talaqqi Surah Al-Fatihah, pengenalan huruf hijaiyyah, serta makharijul huruf bagi santri TPQ Sirojul Aulad.",
+    isi: `BOGOR — Mahasiswa Kuliah Kerja Nyata (**KKN**) Universitas Ibn Khaldun (**UIKA**) Bogor Kelompok 25 melaksanakan program pengabdian masyarakat melalui **Program Baca Tulis Al-Qur'an (BTQ)** di Taman Pendidikan Al-Qur'an (**TPQ**) Sirojul Aulad, Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
+
+Kegiatan yang berlangsung sepanjang bulan **Agustus 2026** ini difokuskan pada penguatan literasi Al-Qur'an sejak usia dini melalui bimbingan intensif yang terstruktur dan adaptif terhadap kebutuhan santri.
+
+Pentingnya Fondasi Literasi Al-Qur'an Sejak Dini
+
+Al-Qur'an merupakan pedoman hidup utama bagi umat Islam. Kemampuan membaca Al-Qur'an dengan baik dan benar merupakan fondasi dasar yang krusial untuk ditanamkan sejak usia dini. Kemampuan ini tidak hanya berkaitan dengan pengenalan simbol huruf hijaiyah, tetapi juga mencakup pelafalan sesuai harakat, ketepatan *makharijul huruf*, serta kaidah tajwid secara bertahap.
+
+Berdasarkan observasi awal mahasiswa KKN di TPQ Sirojul Aulad, santri yang mengikuti pengajian memiliki latar belakang kemampuan yang beragam. Sebagian anak sudah mampu membaca dengan lancar, sementara sebagian lainnya masih memerlukan bimbingan intensif dalam mengenali huruf hijaiyah tunggal maupun bersambung serta membedakan tanda baca.
+
+Metode Pembelajaran Interaktif dan Bertahap
+
+Untuk menjawab tantangan tersebut, tim KKN Kelompok 25 menerapkan metode pembelajaran bertahap yang memadukan keteladanan bacaan (*talaqqi*), praktik membaca bergiliran, pengulangan berulang, serta koreksi langsung (*direct correction*).
+
+Pendampingan diawali dengan penguatan kelancaran dan ketepatan membaca **Surah Al-Fatihah**. Sebagai rukun esensial dalam salat harian, ketepatan bacaan Surah Al-Fatihah menjadi prioritas utama agar santri terbiasa melafalkannya secara tartil dan fasih sejak kecil.
+
+Pengenalan Huruf Hijaiyyah dan Makharijul Huruf
+
+Setelah pemantapan Surah Al-Fatihah, santri dibimbing mempelajari tempat keluarnya bunyi huruf (*makharijul huruf*). Mahasiswa mendemonstrasikan posisi lidah dan rongga mulut untuk melafalkan huruf-huruf yang kerap tertukar pelafalannya, kemudian santri mempraktikkannya secara bergiliran.
+
+Pendampingan satu per satu (*one-on-one*) diberikan kepada santri yang membutuhkan latihan ekstra. Selain materi mengaji, mahasiswa juga menghadirkan kegiatan kreatif selingan seperti mewarnai kaligrafi edukatif agar anak-anak tetap ceria, antusias, dan tidak jenuh selama proses belajar.
+
+Sinergi Bersama Pengelola TPQ dan Warga
+
+Keberhasilan program BTQ ini terwujud berkat kerja sama yang solid antara mahasiswa KKN, pengelola TPQ Sirojul Aulad di bawah asuhan **Ustaz Asep**, wali santri, serta tokoh masyarakat RT 19 Kampung Cikalangcing.
+
+Program ditutup dengan acara perpisahan penuh haru yang menampilkan unjuk hafalan surah pendek dan pembacaan ayat suci Al-Qur'an oleh anak-anak santri binaan.
+
+Melalui program pendampingan BTQ ini, KKN UIKA Kelompok 25 berharap benih cinta Al-Qur'an yang telah disemai dapat terus tumbuh, membentuk generasi muslim Desa Cinangneng yang tidak hanya fasih melafalkan ayat suci, tetapi juga berakhlak mulia.`,
+    penulis: [
+      "Urfa Haula Syakuro",
+      "Lintangarsi Pinastika",
+      "Ahmad Supriyadi",
+      "Muhammad Musa Arsyad",
+      "Andara Goestyawan",
+      "Dr. Yeni Raini, M.Pd.",
+    ],
+    tanggal: "2026-08-20",
+    cover: "/img/artikel/btq-sirojul-aulad.jpg",
+    featured: false,
+    tag: ["keagamaan", "btq", "literasi-quran", "tpq-sirojul-aulad"],
+    lokasi: "TPQ Sirojul Aulad, Desa Cinangneng",
+  },
 ];
 
 export const artikelFeatured = artikel.filter((a) => a.featured);
