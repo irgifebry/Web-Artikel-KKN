@@ -282,8 +282,8 @@ export const galeriMingguan: GaleriMinggu[] = [
       },
       {
         src: "/img/galeri/m4_image18.jpeg",
-        alt: "Penutupan resmi kegiatan mengajar pengajian",
-        caption: "Penutupan Kegiatan Mengajar Pengajian & Perpisahan Anak-Anak TPQ",
+        alt: "Penutupan kegiatan pengajian TPQ dan pembacaan sholawat serta Asmaul Husna",
+        caption: "Penutupan Pengajian TPQ: Penampilan Sholawat & Asmaul Husna Anak-Anak",
         tanggal: "2026-08-27",
       },
       {

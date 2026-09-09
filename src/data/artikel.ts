@@ -213,7 +213,7 @@ Sinergi Bersama Pengelola TPQ dan Warga
 
 Keberhasilan program BTQ ini terwujud berkat kerja sama yang solid antara mahasiswa KKN, pengelola TPQ Sirojul Aulad di bawah asuhan **Ustaz Asep**, wali murid, serta tokoh masyarakat RT 19 Kampung Cikalangcing.
 
-Program ditutup dengan acara perpisahan penuh haru yang menampilkan unjuk hafalan surah pendek dan pembacaan ayat suci Al-Qur'an oleh anak-anak binaan.
+Program ditutup dengan acara perpisahan penuh haru yang menampilkan penampilan pembacaan sholawat serta lantunan Asmaul Husna dengan penuh khidmat oleh anak-anak binaan TPQ Sirojul Aulad.
 
 Melalui program pendampingan BTQ ini, KKN UIKA Kelompok 25 berharap benih cinta Al-Qur'an yang telah disemai dapat terus tumbuh, membentuk generasi muslim Desa Cinangneng yang tidak hanya fasih melafalkan ayat suci, tetapi juga berakhlak mulia.`,
     penulis: [
