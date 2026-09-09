@@ -1,9 +1,22 @@
+import type { Metadata } from "next";
 import { ArticleCard } from "@/components/ArticleCard";
 import { artikel } from "@/data/artikel";
+import { siteConfig } from "@/lib/site";
 
-export const metadata = {
-  title: "Jejak Kami",
-  description: "Daftar kegiatan KKN 25 UIKA di Desa Cinangneng.",
+export const metadata: Metadata = {
+  title: "Jejak Kami — Laporan & Program Kerja",
+  description:
+    "Daftar lengkap program kerja dan laporan kegiatan pengabdian masyarakat KKN 25 UIKA di Desa Cinangneng.",
+  alternates: {
+    canonical: "/artikel/",
+  },
+  openGraph: {
+    title: "Jejak Kami — KKN 25 Cinangneng",
+    description:
+      "Daftar lengkap program kerja dan laporan kegiatan pengabdian masyarakat KKN 25 UIKA di Desa Cinangneng.",
+    url: "/artikel/",
+    images: [siteConfig.ogImage],
+  },
 };
 
 export default function DaftarArtikelPage() {

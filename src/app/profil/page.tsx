@@ -1,10 +1,23 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { profilKelompok } from "@/data/kelompok";
 import { dosenPembimbing } from "@/data/anggota";
+import { siteConfig } from "@/lib/site";
 
-export const metadata = {
-  title: "Profil Kelompok",
-  description: "Profil Kelompok 25 KKN UIKA 2026 di Desa Cinangneng.",
+export const metadata: Metadata = {
+  title: "Profil Kelompok & Desa Cinangneng",
+  description:
+    "Profil lengkap Kelompok 25 KKN UIKA 2026, tema program pengabdian, dan informasi Desa Cinangneng, Tenjolaya, Bogor.",
+  alternates: {
+    canonical: "/profil/",
+  },
+  openGraph: {
+    title: "Profil Kelompok — KKN 25 Cinangneng",
+    description:
+      "Profil lengkap Kelompok 25 KKN UIKA 2026, tema program pengabdian, dan informasi Desa Cinangneng, Tenjolaya, Bogor.",
+    url: "/profil/",
+    images: [siteConfig.ogImage],
+  },
 };
 
 export default function ProfilPage() {

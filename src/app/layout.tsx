@@ -3,6 +3,7 @@ import { Lora, Source_Sans_3 } from "next/font/google";
 import "./globals.css";
 import { Masthead } from "@/components/Masthead";
 import { Footer } from "@/components/Footer";
+import { siteConfig } from "@/lib/site";
 
 const serif = Lora({
   subsets: ["latin"],
@@ -20,23 +21,95 @@ const sans = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.url),
   title: {
-    default: "KKN 25 Desa Cinangneng — Universitas Ibn Khaldun",
-    template: "%s — KKN 25 Cinangneng",
+    default: siteConfig.name,
+    template: `%s — ${siteConfig.shortName}`,
   },
-  description:
-    "Laporan dan kegiatan hasil Kuliah Kerja Nyata Kelompok 25 Universitas Ibn Khaldun di Desa Cinangneng, Kabupaten Bogor, 2025.",
+  description: siteConfig.description,
+  keywords: siteConfig.keywords,
   authors: [{ name: "Irgi Febryansyah", url: "https://github.com/irgifebry" }],
-  creator: "Irgi Febryansyah",
+  creator: siteConfig.creator,
   publisher: "KKN 25 UIKA Bogor",
-  metadataBase: new URL("https://kkn25-cinangneng.example.com"),
-  openGraph: {
-    title: "KKN 25 Desa Cinangneng — Universitas Ibn Khaldun",
-    description:
-      "Kegiatan pilihan hasil pengabdian masyarakat KKN 25 UIKA di Desa Cinangneng.",
-    type: "website",
-    locale: "id_ID",
+  alternates: {
+    canonical: "./",
   },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/favicon.svg",
+  },
+  openGraph: {
+    title: siteConfig.name,
+    description: siteConfig.description,
+    url: siteConfig.url,
+    siteName: siteConfig.name,
+    locale: "id_ID",
+    type: "website",
+    images: [
+      {
+        url: siteConfig.ogImage,
+        width: 1200,
+        height: 630,
+        alt: siteConfig.name,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteConfig.name,
+    description: siteConfig.description,
+    images: [siteConfig.ogImage],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "EducationalOrganization",
+      "@id": `${siteConfig.url}/#organization`,
+      name: "KKN 25 Desa Cinangneng — UIKA Bogor",
+      url: siteConfig.url,
+      logo: `${siteConfig.url}${siteConfig.ogImage}`,
+      image: `${siteConfig.url}${siteConfig.ogImage}`,
+      description: siteConfig.description,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Desa Cinangneng",
+        addressRegion: "Kabupaten Bogor, Jawa Barat",
+        addressCountry: "ID",
+      },
+      parentOrganization: {
+        "@type": "CollegeOrUniversity",
+        name: "Universitas Ibn Khaldun Bogor",
+        url: "https://uika-bogor.ac.id",
+      },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteConfig.url}/#website`,
+      url: siteConfig.url,
+      name: "Jejak Di Desa — KKN 25 Cinangneng",
+      publisher: {
+        "@id": `${siteConfig.url}/#organization`,
+      },
+      inLanguage: "id-ID",
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -46,6 +119,14 @@ export default function RootLayout({
 }) {
   return (
     <html lang="id" className={`${serif.variable} ${sans.variable}`}>
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
+      </head>
       <body className="min-h-screen flex flex-col">
         <Masthead />
         <main className="flex-1">{children}</main>

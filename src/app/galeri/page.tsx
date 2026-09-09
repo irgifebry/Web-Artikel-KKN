@@ -1,10 +1,23 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { galeriMingguan } from "@/data/galeri";
 import { formatTanggal } from "@/lib/format";
+import { siteConfig } from "@/lib/site";
 
-export const metadata = {
-  title: "Galeri",
-  description: "Dokumentasi kegiatan KKN 25 UIKA di Desa Cinangneng dari Logbook Minggu 1 sampai Minggu 4.",
+export const metadata: Metadata = {
+  title: "Galeri Dokumentasi Kegiatan",
+  description:
+    "Dokumentasi foto resmi kegiatan KKN 25 UIKA di Desa Cinangneng dari Logbook Minggu 1 sampai Minggu 4.",
+  alternates: {
+    canonical: "/galeri/",
+  },
+  openGraph: {
+    title: "Galeri Dokumentasi Kegiatan — KKN 25 Cinangneng",
+    description:
+      "Dokumentasi foto resmi kegiatan KKN 25 UIKA di Desa Cinangneng dari Logbook Minggu 1 sampai Minggu 4.",
+    url: "/galeri/",
+    images: [siteConfig.ogImage],
+  },
 };
 
 export default function GaleriPage() {

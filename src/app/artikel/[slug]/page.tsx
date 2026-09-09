@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { artikel, artikelBySlug } from "@/data/artikel";
 import { formatTanggal } from "@/lib/format";
+import { getBaseUrl, siteConfig } from "@/lib/site";
 
 export function generateStaticParams() {
   return artikel.map((a) => ({ slug: a.slug }));
@@ -16,10 +17,30 @@ export function generateMetadata({
 }): Metadata {
   const a = artikelBySlug(params.slug);
   if (!a) return { title: "Artikel tidak ditemukan" };
+  const canonicalPath = `/artikel/${a.slug}/`;
   return {
     title: a.judul,
     description: a.dek,
+    keywords: a.tag,
+    alternates: {
+      canonical: canonicalPath,
+    },
     openGraph: {
+      title: a.judul,
+      description: a.dek,
+      type: "article",
+      url: canonicalPath,
+      publishedTime: a.tanggal,
+      authors: a.penulis,
+      images: [
+        {
+          url: a.cover,
+          alt: a.judul,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
       title: a.judul,
       description: a.dek,
       images: [a.cover],
@@ -54,9 +75,76 @@ export default function DetailArtikel({
   if (!a) notFound();
 
   const paragraphs = a.isi.split("\n\n").filter(Boolean);
+  const baseUrl = getBaseUrl();
+  const articleUrl = `${baseUrl}/artikel/${a.slug}/`;
+  const imageUrl = a.cover.startsWith("http") ? a.cover : `${baseUrl}${a.cover}`;
+
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "NewsArticle",
+        "@id": `${articleUrl}#article`,
+        isPartOf: {
+          "@type": "WebPage",
+          "@id": articleUrl,
+        },
+        headline: a.judul,
+        description: a.dek,
+        image: [imageUrl],
+        datePublished: a.tanggal,
+        dateModified: a.tanggal,
+        author: a.penulis.map((p) => ({
+          "@type": "Person",
+          name: p,
+        })),
+        publisher: {
+          "@type": "EducationalOrganization",
+          name: siteConfig.name,
+          url: baseUrl,
+          logo: {
+            "@type": "ImageObject",
+            url: `${baseUrl}${siteConfig.ogImage}`,
+          },
+        },
+        mainEntityOfPage: articleUrl,
+        keywords: a.tag.join(", "),
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${articleUrl}#breadcrumb`,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Beranda",
+            item: `${baseUrl}/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Jejak Kami",
+            item: `${baseUrl}/artikel/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: a.judul,
+            item: articleUrl,
+          },
+        ],
+      },
+    ],
+  };
 
   return (
     <article className="container py-10 max-w-3xl">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <nav aria-label="Breadcrumb" className="text-[12px] text-muted mb-4">
         <Link href="/" className="hover:text-accent">
           Beranda

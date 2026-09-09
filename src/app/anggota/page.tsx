@@ -1,9 +1,22 @@
+import type { Metadata } from "next";
 import { anggota, dosenPembimbing } from "@/data/anggota";
 import { AnggotaGrid } from "@/components/AnggotaGrid";
+import { siteConfig } from "@/lib/site";
 
-export const metadata = {
-  title: "DPL & Anggota",
-  description: "Daftar DPL dan anggota Kelompok 25 KKN UIKA 2026 berdasarkan divisi.",
+export const metadata: Metadata = {
+  title: "DPL & Anggota Kelompok",
+  description:
+    "Daftar Dosen Pembimbing Lapangan (DPL) dan seluruh anggota mahasiswa Kelompok 25 KKN UIKA 2026 berdasarkan divisi.",
+  alternates: {
+    canonical: "/anggota/",
+  },
+  openGraph: {
+    title: "DPL & Anggota — KKN 25 Cinangneng",
+    description:
+      "Daftar Dosen Pembimbing Lapangan (DPL) dan seluruh anggota mahasiswa Kelompok 25 KKN UIKA 2026 berdasarkan divisi.",
+    url: "/anggota/",
+    images: [siteConfig.ogImage],
+  },
 };
 
 export default function AnggotaPage() {

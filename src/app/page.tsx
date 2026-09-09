@@ -6,6 +6,9 @@ import { profilKelompok } from "@/data/kelompok";
 export default function HomePage() {
   return (
     <div className="container py-8 sm:py-12">
+      <h1 className="sr-only">
+        KKN 25 Desa Cinangneng — Universitas Ibn Khaldun Bogor
+      </h1>
       <FeaturedHero items={artikelFeatured} />
 
       <section
