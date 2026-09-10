@@ -6,10 +6,10 @@ export const artikel: Artikel[] = [
     judul:
       "KKN UIKA Bogor Kelompok 25 Hadirkan Program CERIA di SMPIT Yashoda, Dorong Siswa Jadi Cerdas, Berilmu, dan Beradab",
     kicker: "PENDIDIKAN",
-    dek: "Program yang berlangsung pada 3–11 Agustus 2026 ini memadukan pendampingan pembelajaran, penguatan literasi, pembiasaan shalat dhuha, serta sosialisasi pendidikan dan adab bagi siswa SMPIT Yashoda.",
+    dek: "Program ini memadukan pendampingan pembelajaran, penguatan literasi, pembiasaan shalat dhuha, serta sosialisasi pendidikan dan adab bagi siswa SMPIT Yashoda.",
     isi: `BOGOR — Mahasiswa Kuliah Kerja Nyata (**KKN**) Universitas Ibn Khaldun (**UIKA**) Bogor Kelompok 25 melaksanakan rangkaian **Program CERIA** (*Cerdas, Berilmu, dan Beradab*) di SMPIT Yashoda, RT 01/RW 01, Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
 
-Kegiatan yang berlangsung pada **3–11 Agustus 2026** tersebut menjadi wujud kontribusi nyata mahasiswa KKN dalam mendukung proses pendidikan sekaligus memperkuat karakter siswa di lingkungan sekolah.
+Kegiatan tersebut menjadi wujud kontribusi nyata mahasiswa KKN dalam mendukung proses pendidikan sekaligus memperkuat karakter siswa di lingkungan sekolah.
 
 Program CERIA dirancang secara terpadu dengan mengintegrasikan tiga nilai utama: **Cerdas**, **Berilmu**, dan **Beradab**. Ketiganya diwujudkan melalui pendampingan belajar di kelas, penguatan literasi dasar, pembiasaan shalat dhuha berjamaah, serta sosialisasi interaktif bertema *"Ilmu Menerangi Masa Depan, Adab Menghiasi Kehidupan."*
 
@@ -70,7 +70,7 @@ Bagi mahasiswa KKN UIKA Kelompok 25, program ini merupakan bentuk pengabdian mas
       "Aldi Rahman",
       "Dr. Yeni Raini, M.Pd.",
     ],
-    tanggal: "2026-08-11",
+    tanggal: "2026-09-05",
     cover: "/img/artikel/ceria.jpg",
     featured: true,
     tag: ["pendidikan", "ceria", "smpit-yashoda"],
@@ -129,7 +129,7 @@ Melalui inovasi pipa paralon dan stiker reflektif ini, mahasiswa KKN UIKA Bogor 
       "Muhammad Irfan Jiddan",
       "Muhammad Yusuf Adbullah",
     ],
-    tanggal: "2026-08-25",
+    tanggal: "2026-09-05",
     cover: "/img/artikel/reflektor.jpg",
     featured: true,
     tag: ["inovasi", "keselamatan-jalan", "reflektor-paralon"],
@@ -175,7 +175,7 @@ Melalui sinergi antara mahasiswa dan pelaku usaha lokal, KKN UIKA Bogor Kelompok
       "Linta Asria Rumidha",
       "Husna Gibran Maulana",
     ],
-    tanggal: "2026-08-28",
+    tanggal: "2026-09-05",
     cover: "/img/artikel/umkm-shopee.jpg",
     featured: false,
     tag: ["umkm", "digitalisasi", "shopee", "ekonomi"],
@@ -189,9 +189,9 @@ Melalui sinergi antara mahasiswa dan pelaku usaha lokal, KKN UIKA Bogor Kelompok
     dek: "Mahasiswa KKN UIKA Kelompok 25 mengadakan edukasi gizi seimbang bagi 18 ibu rumah tangga di Desa Cinangneng, meningkatkan pemahaman peserta sebesar 17,8 persen.",
     isi: `BOGOR — Upaya membangun keluarga sehat dapat dimulai dari hal sederhana di rumah, salah satunya melalui pemenuhan gizi yang seimbang. Kesadaran tersebut menjadi perhatian mahasiswa Kuliah Kerja Nyata (KKN) Universitas Ibn Khaldun (UIKA) Bogor Kelompok 25 melalui kegiatan edukasi kesehatan bagi masyarakat Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
 
-Mengangkat tema "Edukasi Kesehatan Gizi Seimbang", kegiatan tersebut dilaksanakan pada 28 Agustus 2026 di Majelis Taklim RT 19, Desa Cinangneng, dan diikuti oleh 18 ibu rumah tangga.
+Mengangkat tema "Edukasi Kesehatan Gizi Seimbang", kegiatan tersebut dilaksanakan di Majelis Taklim RT 19, Desa Cinangneng, dan diikuti oleh 18 ibu rumah tangga.
 
-Kegiatan ini merupakan bagian dari rangkaian pengabdian mahasiswa KKN UIKA Kelompok 25 yang berlangsung selama 1–31 Agustus 2026. Edukasi dirancang sebagai upaya meningkatkan pemahaman masyarakat mengenai pentingnya gizi seimbang sekaligus mendorong penerapannya dalam kehidupan keluarga sehari-hari.
+Kegiatan ini merupakan bagian dari rangkaian pengabdian mahasiswa KKN UIKA Kelompok 25. Edukasi dirancang sebagai upaya meningkatkan pemahaman masyarakat mengenai pentingnya gizi seimbang sekaligus mendorong penerapannya dalam kehidupan keluarga sehari-hari.
 
 Berbeda dari penyuluhan yang hanya berfokus pada penyampaian materi, mahasiswa mengemas kegiatan secara interaktif melalui media leaflet, diskusi, sesi tanya jawab, dan ice breaking. Peserta juga diberikan ruang untuk berdiskusi mengenai kebiasaan makan yang mereka terapkan di lingkungan keluarga.
 
@@ -250,7 +250,7 @@ Melalui edukasi gizi seimbang, mahasiswa KKN UIKA Kelompok 25 berupaya mendorong
       "Adinda Aghnia Fatihin",
       "Dr. Yeni Raini, M.Pd.",
     ],
-    tanggal: "2026-08-28",
+    tanggal: "2026-09-11",
     cover: "/img/artikel/gizi-seimbang.jpg",
     featured: false,
     tag: ["kesehatan", "gizi-seimbang", "edukasi", "kkn"],
@@ -264,7 +264,7 @@ Melalui edukasi gizi seimbang, mahasiswa KKN UIKA Kelompok 25 berupaya mendorong
     dek: "Program Baca Tulis Al-Qur'an (BTQ) yang diinisiasi mahasiswa KKN UIKA Kelompok 25 menghadirkan pendampingan talaqqi Surah Al-Fatihah, pengenalan huruf hijaiyyah, serta makharijul huruf bagi anak-anak TPQ Sirojul Aulad.",
     isi: `BOGOR — Mahasiswa Kuliah Kerja Nyata (**KKN**) Universitas Ibn Khaldun (**UIKA**) Bogor Kelompok 25 melaksanakan program pengabdian masyarakat melalui **Program Baca Tulis Al-Qur'an (BTQ)** di Taman Pendidikan Al-Qur'an (**TPQ**) Sirojul Aulad, Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
 
-Kegiatan yang berlangsung sepanjang bulan **Agustus 2026** ini difokuskan pada penguatan literasi Al-Qur'an sejak usia dini melalui bimbingan intensif yang terstruktur dan adaptif terhadap kebutuhan anak-anak.
+Kegiatan ini difokuskan pada penguatan literasi Al-Qur'an sejak usia dini melalui bimbingan intensif yang terstruktur dan adaptif terhadap kebutuhan anak-anak.
 
 Pentingnya Fondasi Literasi Al-Qur'an Sejak Dini
 
@@ -299,7 +299,7 @@ Melalui program pendampingan BTQ ini, KKN UIKA Kelompok 25 berharap benih cinta 
       "Andara Goestyawan",
       "Dr. Yeni Raini, M.Pd.",
     ],
-    tanggal: "2026-08-20",
+    tanggal: "2026-09-09",
     cover: "/img/artikel/btq-sirojul-aulad.jpg",
     featured: false,
     tag: ["keagamaan", "btq", "literasi-quran", "tpq-sirojul-aulad"],

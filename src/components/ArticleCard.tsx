@@ -2,7 +2,6 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Artikel } from "@/types";
 import { formatTanggal } from "@/lib/format";
-
 export function ArticleCard({ a }: { a: Artikel }) {
   return (
     <article className="flex flex-col">
