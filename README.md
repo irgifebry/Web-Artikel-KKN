@@ -1,7 +1,7 @@
 # KKN 25 Desa Cinangneng — UIKA
 
 Situs berita laporan Kuliah Kerja Nyata Kelompok 25 Universitas Ibn Khaldun
-Bogor di Desa Cinangneng, Kabupaten Bogor, 2025.
+Bogor di Desa Cinangneng, Kabupaten Bogor, 2026.
 
 Lima artikel ilmiah, profil kelompok, galeri, dan direktori anggota.
 Look editorial mengikuti idiom New York Times (serif heading, sans body,
@@ -54,4 +54,4 @@ public/
 
 ## Lisensi & kredit
 
-Konten artikel © KKN 25 UIKA 2025. Placeholder gambar adalah SVG original.
+Konten artikel © KKN 25 UIKA 2026. Placeholder gambar adalah SVG original.
