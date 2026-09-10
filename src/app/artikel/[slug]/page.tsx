@@ -188,11 +188,15 @@ export default function DetailArtikel({
       <div className="prose-article mt-8 font-serif text-[18px] leading-relaxed">
         {paragraphs.map((p, i) => {
           // If paragraph is a subheading (short line, no period at end, or specific title)
+          // Strip markdown bold/italic markers before checking length
+          const plainText = p.replace(/\*\*/g, "").replace(/\*/g, "").trim();
           const isHeading =
-            p.length < 80 &&
+            plainText.length < 80 &&
             !p.endsWith(".") &&
             !p.startsWith("BOGOR") &&
-            !p.includes('"');
+            !p.includes('"') &&
+            !p.includes("Kami ingin") &&
+            !p.includes("Harapannya");
 
           if (isHeading) {
             return (
@@ -200,7 +204,7 @@ export default function DetailArtikel({
                 key={i}
                 className="mt-8 mb-3 font-serif text-2xl font-bold text-ink"
               >
-                {p}
+                {renderFormattedText(plainText)}
               </h2>
             );
           }

@@ -182,6 +182,81 @@ Melalui sinergi antara mahasiswa dan pelaku usaha lokal, KKN UIKA Bogor Kelompok
     lokasi: "Kampung Cikalangcing RT 19, Desa Cinangneng",
   },
   {
+    slug: "edukasi-gizi-seimbang-desa-cinangneng",
+    judul:
+      "Mahasiswa KKN UIKA Dorong Kesadaran Gizi Keluarga di Desa Cinangneng, 18 Ibu Rumah Tangga Ikuti Edukasi Gizi Seimbang",
+    kicker: "KESEHATAN",
+    dek: "Mahasiswa KKN UIKA Kelompok 25 mengadakan edukasi gizi seimbang bagi 18 ibu rumah tangga di Desa Cinangneng, meningkatkan pemahaman peserta sebesar 17,8 persen.",
+    isi: `BOGOR — Upaya membangun keluarga sehat dapat dimulai dari hal sederhana di rumah, salah satunya melalui pemenuhan gizi yang seimbang. Kesadaran tersebut menjadi perhatian mahasiswa Kuliah Kerja Nyata (KKN) Universitas Ibn Khaldun (UIKA) Bogor Kelompok 25 melalui kegiatan edukasi kesehatan bagi masyarakat Desa Cinangneng, Kecamatan Tenjolaya, Kabupaten Bogor.
+
+Mengangkat tema "Edukasi Kesehatan Gizi Seimbang", kegiatan tersebut dilaksanakan pada 28 Agustus 2026 di Majelis Taklim RT 19, Desa Cinangneng, dan diikuti oleh 18 ibu rumah tangga.
+
+Kegiatan ini merupakan bagian dari rangkaian pengabdian mahasiswa KKN UIKA Kelompok 25 yang berlangsung selama 1–31 Agustus 2026. Edukasi dirancang sebagai upaya meningkatkan pemahaman masyarakat mengenai pentingnya gizi seimbang sekaligus mendorong penerapannya dalam kehidupan keluarga sehari-hari.
+
+Berbeda dari penyuluhan yang hanya berfokus pada penyampaian materi, mahasiswa mengemas kegiatan secara interaktif melalui media leaflet, diskusi, sesi tanya jawab, dan ice breaking. Peserta juga diberikan ruang untuk berdiskusi mengenai kebiasaan makan yang mereka terapkan di lingkungan keluarga.
+
+**Mendorong Kesadaran Gizi dari Lingkungan Keluarga**
+
+Ibu rumah tangga menjadi salah satu sasaran utama karena memiliki peran penting dalam menentukan jenis, variasi, dan kualitas makanan yang disajikan bagi anggota keluarga.
+
+Melalui kegiatan tersebut, peserta diberikan pemahaman mengenai prinsip gizi seimbang, keberagaman pangan, pemilihan bahan makanan bergizi, pembatasan konsumsi gula, garam, dan lemak (GGL), aktivitas fisik, serta pentingnya menjaga kebersihan dan memantau kondisi kesehatan secara berkala.
+
+Mahasiswa Ilmu Gizi Universitas Ibn Khaldun Bogor, Syahfira Diva, yang terlibat dalam kegiatan tersebut, menekankan bahwa penerapan gizi seimbang dapat dimulai dari kebiasaan sederhana di lingkungan keluarga.
+
+"Kami ingin menyampaikan bahwa menerapkan gizi seimbang tidak harus selalu dengan makanan yang mahal. Yang terpenting adalah bagaimana keluarga dapat memilih makanan yang beragam dan bergizi sesuai dengan kebutuhan, sekaligus mulai membatasi konsumsi gula, garam, dan lemak secara berlebihan."
+
+Menurut Syahfira, edukasi gizi perlu disampaikan dengan pendekatan yang dekat dengan kehidupan masyarakat sehingga pengetahuan yang diperoleh dapat lebih mudah diterapkan.
+
+"Harapannya, setelah mengikuti edukasi ini, ibu-ibu tidak hanya mengetahui apa itu gizi seimbang, tetapi juga bisa menerapkannya dari hal-hal sederhana di rumah. Karena perubahan pola hidup sehat sebenarnya bisa dimulai dari keluarga."
+
+**Pangan Bergizi Tidak Harus Mahal**
+
+Salah satu pesan utama dalam edukasi adalah pentingnya mengonsumsi makanan yang beragam. Mahasiswa mengajak peserta memahami bahwa pemenuhan kebutuhan gizi keluarga tidak selalu membutuhkan bahan makanan dengan harga mahal.
+
+Berbagai sumber pangan yang mudah ditemukan di lingkungan sekitar seperti tempe, tahu, telur, ikan lele, dan sayuran hijau dapat dimanfaatkan sebagai bagian dari menu keluarga yang beragam dan bergizi.
+
+Peserta juga diberikan pemahaman mengenai pentingnya membatasi konsumsi gula, garam, dan lemak secara berlebihan sebagai bagian dari penerapan pola hidup sehat.
+
+Pesan tersebut menjadi penting karena penerapan gizi seimbang pada dasarnya tidak hanya berbicara mengenai apa yang dimakan, tetapi juga bagaimana keluarga membangun kebiasaan hidup sehat secara menyeluruh.
+
+**Pemahaman Peserta Meningkat 17,8 Persen**
+
+Untuk mengetahui dampak edukasi terhadap pemahaman peserta, mahasiswa melakukan evaluasi melalui pre-test dan post-test. 18 ibu rumah tangga mengikuti instrumen evaluasi yang digunakan dalam pengukuran.
+
+Hasil evaluasi menunjukkan adanya peningkatan pemahaman setelah edukasi diberikan. Nilai rata-rata peserta meningkat dari 3,94 atau 78,9 persen pada pre-test menjadi 4,83 atau 96,7 persen pada post-test.
+
+Dengan demikian, terdapat peningkatan pemahaman sebesar 0,89 poin atau 17,8 persen.
+
+Hasil tersebut menjadi indikator positif bahwa penyampaian materi menggunakan media leaflet yang dipadukan dengan diskusi dan interaksi langsung dapat membantu peserta memahami berbagai prinsip dasar gizi seimbang.
+
+**Tidak Berhenti pada Penyuluhan**
+
+Meski peningkatan pemahaman menjadi hasil positif dari kegiatan, mahasiswa menyadari bahwa pengetahuan saja belum cukup untuk menghasilkan perubahan perilaku secara langsung.
+
+Kebiasaan makan yang telah terbentuk, kondisi ekonomi keluarga, preferensi makanan, serta ketersediaan bahan pangan dapat menjadi tantangan dalam penerapan gizi seimbang secara konsisten. Karena itu, edukasi kesehatan perlu dilakukan secara berkelanjutan dan disesuaikan dengan kondisi masyarakat.
+
+Keberlanjutan program dapat dilakukan melalui kolaborasi dengan kader kesehatan dan berbagai kegiatan masyarakat seperti Posyandu, PKK, maupun kegiatan penyuluhan kesehatan lainnya. Dengan adanya penguatan secara berkala, pengetahuan yang diperoleh masyarakat diharapkan dapat berkembang menjadi kebiasaan hidup sehat dalam keluarga.
+
+Bagi mahasiswa KKN UIKA Kelompok 25, edukasi tersebut menjadi salah satu bentuk kontribusi nyata selama menjalankan pengabdian kepada masyarakat. Kegiatan ini diharapkan tidak berhenti sebagai agenda selama masa KKN, tetapi dapat memberikan pengetahuan praktis yang terus diterapkan masyarakat.
+
+Pada akhirnya, membangun keluarga sehat dapat dimulai dari lingkungan paling dekat: rumah dan meja makan keluarga.
+
+Melalui edukasi gizi seimbang, mahasiswa KKN UIKA Kelompok 25 berupaya mendorong masyarakat Desa Cinangneng untuk semakin sadar bahwa menjaga kesehatan keluarga bukan hanya tanggung jawab tenaga kesehatan, tetapi merupakan proses bersama yang dapat dimulai dari pilihan dan kebiasaan sederhana setiap hari.`,
+    penulis: [
+      "Syahfira Diva",
+      "Apison Murib",
+      "Tiara Balqis",
+      "Alivia Zahra",
+      "Adinda Aghnia Fatihin",
+      "Dr. Yeni Raini, M.Pd.",
+    ],
+    tanggal: "2026-08-28",
+    cover: "/img/artikel/gizi-seimbang.jpg",
+    featured: false,
+    tag: ["kesehatan", "gizi-seimbang", "edukasi", "kkn"],
+    lokasi: "Majelis Taklim RT 19, Desa Cinangneng",
+  },
+  {
     slug: "literasi-quran-tpq-sirojul-aulad",
     judul:
       "Penguatan Kemampuan Literasi Al-Qur’an Anak melalui Program Baca Tulis Al-Qur’an di TPQ Sirojul Aulad Desa Cinangneng",
